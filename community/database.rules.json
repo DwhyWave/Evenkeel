@@ -1,0 +1,95 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "posts": {
+      ".indexOn": ["t", "u", "p"],
+      ".read": "query.limitToLast <= 100 && (query.orderByChild === 't' || query.orderByChild === 'u' || query.orderByChild === 'p')",
+      "$post": {
+        ".read": true,
+        ".write": "auth != null && ((!data.exists() && newData.child('u').val() === auth.uid && root.child('users').child(auth.uid).exists() && !root.child('banned').child(auth.uid).exists() && newData.parent().parent().child('rate').child(auth.uid).val() === now && (!root.child('rate').child(auth.uid).exists() || root.child('rate').child(auth.uid).val() < now - 15000)) || (data.exists() && !newData.exists() && (data.child('u').val() === auth.uid || root.child('admins').child(auth.uid).exists())))",
+        ".validate": "newData.hasChildren(['u', 'x', 't']) && $post.matches(/^[A-Za-z0-9_-]{8,40}$/)",
+        "u": { ".validate": "newData.val() === auth.uid || newData.val() === data.val()" },
+        "x": { ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 500 && (!data.exists() || newData.val() === data.val())" },
+        "t": { ".validate": "newData.val() === now || newData.val() === data.val()" },
+        "p": { ".validate": "newData.isString() && newData.val().matches(/^[A-Z0-9]{1,20}$/) && (!data.parent().exists() || newData.val() === data.val())" },
+        "m": { ".validate": "(newData.val() === 1 || newData.val() === -1) && (!data.parent().exists() || newData.val() === data.val())" },
+        "r": {
+          "$uid": {
+            ".write": "auth != null && auth.uid === $uid && root.child('posts').child($post).exists() && root.child('users').child(auth.uid).exists() && !root.child('banned').child(auth.uid).exists()",
+            ".validate": "auth.uid === $uid && newData.isString() && newData.val().matches(/^[nstaf]$/)"
+          }
+        },
+        "b": {
+          "$reply": {
+            ".write": "auth != null && ((!data.exists() && newData.child('u').val() === auth.uid && root.child('posts').child($post).exists() && root.child('users').child(auth.uid).exists() && !root.child('banned').child(auth.uid).exists() && newData.parent().parent().parent().parent().child('rate').child(auth.uid).val() === now && (!root.child('rate').child(auth.uid).exists() || root.child('rate').child(auth.uid).val() < now - 5000)) || (data.exists() && !newData.exists() && (data.child('u').val() === auth.uid || root.child('admins').child(auth.uid).exists())))",
+            ".validate": "newData.hasChildren(['u', 'x', 't'])",
+            "u": { ".validate": "newData.val() === auth.uid" },
+            "x": { ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 300" },
+            "t": { ".validate": "newData.val() === now" },
+            "$other": { ".validate": false }
+          }
+        },
+        "flags": {
+          ".write": "auth != null && newData.val() === (data.exists() ? data.val() : 0) + 1 && !root.child('reports').child($post).child(auth.uid).exists() && newData.parent().parent().parent().child('reports').child($post).child(auth.uid).exists()",
+          ".validate": "data.parent().exists() && newData.val() === (data.exists() ? data.val() : 0) + 1"
+        },
+        "$other": { ".validate": false }
+      }
+    },
+    "rate": {
+      "$uid": { ".write": "auth != null && auth.uid === $uid", ".validate": "newData.val() === now" }
+    },
+    "users": {
+      "$uid": {
+        ".read": true,
+        ".write": "auth != null && auth.uid === $uid && auth.token.firebase.sign_in_provider === 'google.com'",
+        ".validate": "newData.hasChildren(['n', 't'])",
+        "n": { ".validate": "newData.isString() && newData.val().matches(/^[A-Za-z0-9][A-Za-z0-9_.]{2,19}$/) && !newData.val().matches(/evenkeel|admin|support|official|moderator/i) && newData.parent().parent().parent().child('names').child(newData.val().toLowerCase().replace('.', '-')).val() === auth.uid" },
+        "f": { ".validate": "newData.isString() && newData.val().length <= 300 && newData.val().matches(/^https:\\/\\/lh[0-9]\\.googleusercontent\\.com\\//)" },
+        "o": { ".validate": "newData.isString() && newData.val().length <= 160" },
+        "t": { ".validate": "newData.val() === now || newData.val() === data.val()" },
+        "$other": { ".validate": false }
+      }
+    },
+    "names": {
+      "$name": {
+        ".read": true,
+        ".write": "auth != null && ((!data.exists() && newData.val() === auth.uid) || data.val() === auth.uid)",
+        ".validate": "newData.val() === auth.uid && $name.matches(/^[a-z0-9_-]{3,20}$/)"
+      }
+    },
+    "following": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        "$target": { ".write": "auth != null && auth.uid === $uid && $target !== $uid", ".validate": "newData.val() === true" }
+      }
+    },
+    "followers": {
+      "$target": {
+        ".read": true,
+        "$uid": { ".write": "auth != null && auth.uid === $uid && $target !== $uid", ".validate": "newData.val() === true" }
+      }
+    },
+    "reports": {
+      ".read": "auth != null && root.child('admins').child(auth.uid).exists()",
+      "$post": {
+        "$uid": {
+          ".write": "auth != null && ((auth.uid === $uid && !data.exists()) || root.child('admins').child(auth.uid).exists())",
+          ".validate": "newData.isString() && newData.val().matches(/^(scam|spam|abuse|other)$/)"
+        }
+      }
+    },
+    "private": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid",
+        "blocked": { "$target": { ".validate": "newData.val() === true" } },
+        "backup": { ".validate": "newData.isString() && newData.val().length <= 60000" },
+        "$other": { ".validate": false }
+      }
+    },
+    "admins": { "$uid": { ".read": "auth != null && auth.uid === $uid" } },
+    "banned": { "$uid": { ".read": "auth != null && auth.uid === $uid", ".write": "auth != null && root.child('admins').child(auth.uid).exists()", ".validate": "newData.val() === true" } }
+  }
+}
