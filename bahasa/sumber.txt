@@ -1,0 +1,1183 @@
+Tetap tegak di tengah ombak
+Pasar
+Cari pair
+Setelan
+Urutan daftar
+Jenis pasar
+Futures
+Spot
+Pilih bursa
+Kategori
+Pair
+Harga
+Analisa
+Bagian analisa
+Interval
+Saring koin
+Peta titik semua koin
+Saring whale
+Jenis order
+Sinyal
+Pengaturan pemantau
+Jenis kabar
+Posisi
+Jurnal trading
+Tambah posisi
+Kembali
+Jurnal
+Komunitas
+Akun
+Urutan postingan
+Postingan baru
+Nama pair
+Kosongkan
+Bursa
+Cari pair lain
+Bagikan ringkasan
+Rentang candle
+Isi grafik
+Layar penuh
+Ke candle terbaru
+Menu utama
+Ganti ke tema putih
+Ganti ke tema hitam
+Tutup
+{a} disalin
+baru saja
+{n} menit
+{n} jam
+{n} hari
+Game dan NFT
+Infrastruktur
+Privasi
+Token bursa
+Baru|kategori
+Fee 0%
+Saham dan indeks
+Emas dan komoditas
+Teratas
+Naik|tab
+Turun|tab
+Dipantau
+Funding
+Semua
+tidak tersambung
+terlalu lambat
+menolak wilayah ini
+sedang membatasi
+jawabannya tidak terbaca
+24 jam
+Daftar pasar belum terambil
+Bursa membatasi sementara. Tunggu satu menit, lalu coba lagi.
+Internetmu mungkin mati, atau jaringan ini tidak bisa menjangkau bursa. Coba pindah dari Wi-Fi ke data seluler, atau sebaliknya.
+Muat lagi
+Belum ada pair yang dipantau
+Buka satu pair, lalu ketuk lonceng di samping harganya. Pair itu diperiksa lebih dulu untuk sinyal entry dan whale.
+Tidak ada pair yang cocok
+Harga lama, jam {j}
+Bursa belum bisa dijangkau dari jaringan ini. Jangan dipakai untuk entry.
+Sedang mengambil harga baru.
+{n} bursa
+tidak terjangkau
+Pair naik
+long bayar
+short bayar
+seimbang
+Semua bursa
+Posisi di pair apa?
+Hasil di {m}
+Tidak ada di daftar {b}. Ketuk Analisa untuk mencarinya di bursa lain.
+Terakhir dibuka
+Ikhtisar
+Rencana
+Struktur
+Aliran
+Indikator
+Whale
+Diskusi
+Ketik nama pair dulu, contohnya BTCUSDT.P
+Nama pair tidak terbaca. Pakai huruf dan angka, contohnya BTCUSDT.P
+Mencari {a} di {b}
+Mencari {a} di semua bursa
+Mengambil candle dari {b}
+#{n} volume
+Coba lagi
+{a} tidak ditemukan
+Pair ini tidak ada di {b} ({m}). Cek ejaannya, atau cari di pasar {l}.
+Cari di {l}
+Bursa menolak koneksi ini
+{b} tidak melayani wilayah atau jaringan yang kamu pakai.
+Pakai bursa lain
+Terlalu banyak permintaan
+Tidak tersambung ke bursa
+Cek koneksi internet. Kalau situs lain terbuka normal, operatormu mungkin memblokir bursa ini.
+Data bursa tidak terbaca
+Jawaban dari bursa berbeda dari biasanya. Coba lagi atau pilih bursa lain. Kode: {k}.
+Dihitung ulang dengan candle terbaru
+1 menit
+5 menit
+15 menit
+1 jam
+4 jam
+1 hari
+Live dari {b}
+Menyambung ke {b}
+Tiap detik dari {b}
+Terputus dari {b}
+Keluar dari layar penuh
+Entry, stop, dan patokan target
+Posisi saya
+Level
+Support dan resistance
+Profil volume
+Sejak ayunan terakhir dimulai
+Panel terpisah, 14
+Batal
+Keluar
+Riwayat harga belum cukup
+Pair ini baru punya {n} candle 1 jam. Rencana butuh minimal 72, sekitar 3 hari sejak listing. Grafik live tetap bisa dipakai.
+Belum ada rencana
+Riwayat harganya belum cukup untuk dihitung.
+Notifikasi {a}
+Harian
+Open interest
+OI 24 jam
+Akun long
+Akun short
+Leverage maks
+Tertinggi 24j
+Terendah 24j
+Volume 24j
+Ayunan 1 jam
+7 hari
+RSI 1 jam
+Statistik
+Derivatif
+Memeriksa {n} bursa
+grafik
+Volume gabungan {a} USDT.
+Selisih harga antar bursa {p}.
+Ketuk bursa untuk memindahkan grafik ke sana.
+Tidak ada di {b}.
+Tidak tersambung: {b}.
+{a} dari {n}
+Funding 8j
+Volume
+Harga sekarang
+Salin {a}
+Batal keluar
+Stop awal
+{p} dari entry
+zona {z}
+tutup di atas {x}
+tutup di bawah {x}
+Patokan {n}
+Skenario
+R adalah kelipatan jarak stop: 2R berarti untung dua kali risikonya.
+Ketuk angka untuk menyalin.
+Kapan keluar
+Kapan masuk
+Kenapa di harga ini
+Kapan batal keluar
+Kenapa stop di situ
+Cara keluar
+Batalkan rencana kalau
+Patokan harga
+Di pair ini sendiri
+Menghitung
+Batas leverage
+Paling tinggi {n}x. Di atas itu likuidasi bisa datang sebelum stop yang berjarak {p}.
+Terpicu pukul {j} di {p}.
+Masih dalam batas entry sampai {x}.
+Harga sudah terlalu jauh untuk masuk.
+Berapa besar posisinya
+Modal
+Risiko per sinyal
+Leverage
+Isi modal dan risiko dengan angka lebih dari 0.
+Size
+{n} kontrak
+kurang dari 1 kontrak ({a})
+Nilai posisi
+Margin di {n}x
+Rugi kalau kena stop, termasuk fee
+Perkiraan likuidasi
+Likuidasi datang sebelum stop.
+Di {n}x posisi ditutup bursa di {a}, padahal stop di {b}. Turunkan ke {m}x atau kurang.
+Jarak likuidasi ke stop tipis.
+Batas yang longgar untuk stop ini {m}x.
+Modal tidak cukup.
+Beli maksimal {a}, risikonya jadi lebih kecil dari {p}%.
+Margin melebihi modal.
+Pakai minimal {n}x atau kecilkan risikonya.
+Risiko {p}% terlalu besar.
+Di simulasi {a}–{b}, penurunan terdalam {n}R. Dengan risiko {p}% per sinyal itu setara {m} modal.
+Catat sebagai posisi saya
+Belum ada posisi di {a}
+Salin angkanya dari bursa. Aplikasi menilai jarak likuidasi, letak SL, dan risikonya.
+Isi posisi
+Punya posisi di sini?
+Isi untuk dinilai dan dijaga
+Isi
+Posisi spot
+Posisi long
+Posisi short
+Ubah
+Posisi sudah ditutup
+{p} dari harga
+LQ, perkiraan
+Yang bisa kamu lakukan
+Yang diperiksa
+Hitungan teknikal dari data publik, bukan nasihat keuangan. LQ yang berlaku adalah yang tertulis di bursa.
+Arah posisi
+Margin
+Avg. price
+Liq. price
+boleh kosong
+sebaiknya diisi
+Simpan posisi
+Posisi {a}
+Nilai posisi {a}.
+Leverage sekitar {n}x.
+Likuidasi kira-kira {a}.
+Salin angkanya dari aplikasi bursa.
+Salin angkanya dari halaman posisi di aplikasi bursa. Kalau LQ kosong, likuidasi diperkirakan dari margin.
+Posisi disimpan
+Ketuk baris untuk membaca artinya di pair ini.
+{a} dari {b}
+Level harga
+Makin banyak garis biru, makin kuat levelnya: lebih sering diuji atau dari candle yang lebih besar.
+Tidak ada level tercatat di atas harga ini.
+Tidak ada level tercatat di bawah harga ini.
+Posisi pasar futures
+Data {b}, candle 1 jam terakhir ditutup {j}.
+Rencana dihitung ulang tiap candle 1 jam ditutup, harga dan status berjalan live.
+Hitungan teknikal, bukan nasihat keuangan. Hasil uji masa lalu tidak menjamin hasil berikutnya.
+Grafik memakai {a}.
+Belum ada analisa untuk dibagikan
+Ringkasan disalin
+Belum ada whale dalam {n} menit terakhir. Yang tampil di bawah order terbesar sejauh ini.
+Order besar dari dua sisi seimbang.
+Order besar lebih banyak dari sisi beli.
+Order besar lebih banyak dari sisi jual.
+Ini info arus transaksi, belum terbukti sebagai sinyal masuk.
+Beli besar, {n} order
+Jual besar, {n} order
+Beli
+Likuidasi: long {a}, short {b}.
+Short dilikuidasi
+Long dilikuidasi
+Jual
+Order besar
+Live, {a} dari {n} bursa
+Tidak ada bursa yang tersambung
+Menyambung ke bursa
+Whale berarti satu order mulai {a} USDT, disesuaikan dengan ramainya pair ini di semua bursa. Rekaman {n} menit terakhir.
+Kabari dari latar belakang
+Notifikasi saat volume 1 menit melonjak 10x di {a}
+Menunggu order
+Order di {a} muncul di sini begitu terjadi.
+Likuidasi
+Berhenti merekam {n} menit
+{n} order baru
+Menunggu order besar
+Posisi yang ditutup paksa bursa muncul di sini begitu terjadi, mulai {a} USDT.
+Order besar muncul di sini begitu terjadi. Batasnya disesuaikan dengan ramainya tiap koin.
+Menyambung ke {n} bursa
+data {a}
+Paling banyak dibeli: {a}.
+Paling banyak dijual: {a}.
+Rekaman 15 menit terakhir, dari semua koin yang dipantau.
+Otomatis
+Nilai order mulai (USDT)
+Otomatis: tiap koin punya batasnya sendiri. BTC sekitar {a}, koin kecil bisa mulai {b}.
+Koin teramai yang dipantau
+Makin banyak koin, makin boros data. 30 koin memakai sekitar 5 MB per menit, dan berhenti begitu kamu keluar dari layar ini.
+Mati
+Tidak tersambung
+Live
+Tidak ada koinnya
+Menyambung
+Sebagian operator internet memblokir bursa tertentu. Yang tidak tersambung dilewati, sisanya tetap jalan.
+Sisakan minimal satu bursa
+{a} tidak dipantau lagi
+{a} tidak ada di futures {b}, jadi belum bisa dipantau
+Paling banyak 20 pair. Lepas satu dulu.
+{a} dipantau: sinyal entry dan whale
+{a} sudah masuk daftar.
+Pemantau bekerja walau aplikasi ditutup dan hanya membaca data harga publik.
+Zona entry
+Kabar siap-siap begitu harga masuk zona long atau short yang lolos saringan, dari {n} pair teramai.
+Sinyal entry
+Kabar kedua begitu candle 1 jam mengonfirmasinya.
+Geser stop dan keluar
+Setiap sinyal dikawal sampai selesai.
+Whale alert
+Lonjakan volume dan open interest di pair pilihanmu.
+Nyalakan pemantau
+Sinyal datang sendiri
+Pemantau hanya berjalan di aplikasi Android
+Pemantau dimatikan
+Pemantau menyala
+Entry
+Entry {a}, stop digeser ke {b}
+Entry {a}, stop {b}
+Entry {a}, keluar {b}
+Masih jalan
+Selesai untung
+Kena stop
+Lanjutan sinyal
+Posisi kamu
+Alarm harga
+Pemantau mati
+Dicek {j}
+{n} pair pilihan
+{n} pair teramai
+{n} live
+Nyalakan supaya sinyal dan whale masuk tanpa membuka aplikasi
+Pemantau latar belakang
+Rem rugi aktif sampai {j}
+Kerugian hari ini mencapai batas. Sinyal entry ditahan supaya kamu tidak membalas loss.
+Lepas
+Notifikasi belum diizinkan
+Sinyal tetap dicatat di sini, tapi HP tidak berbunyi
+Izinkan
+Penghemat baterai masih aktif
+Android bisa menunda pengecekan sampai belasan menit
+Atur
+Dekat zona entry
+Ringkas
+di zona
+Zona {z}, stop {s}. {m}
+Mutu kuat.
+Mutu cukup.
+Belum entry. Tunggu candle 1 jam tutup keluar dari zona searah tren, notifikasinya menyusul.
+Rapor {n} sinyal:
+Mode simulasi
+{u} untung. Setara {a} USDT dengan risiko {p}% dari modal {m}
+Semua sinyal dicatat hasilnya otomatis. Lihat dulu sebelum memakai uang
+Sedang jalan
+Terbaru
+Belum ada kabar
+Belum ada sinyal entry
+Belum ada whale alert
+Belum ada kabar posisi
+Sinyal dicek setiap candle 1 jam tutup. Yang tidak lolos saringan tidak dikirim, jadi bisa saja sehari tidak ada.
+Muncul saat volume 1 menit di pair pilihanmu melonjak 10x, atau open interest berubah tajam di pair mana pun.
+Peringatan likuidasi, SL, TP, dan tren berbalik untuk posisi yang kamu catat, juga alarm harga.
+Pengecekan sinyal berikutnya pukul {j}.
+Rem ini dipasang karena kerugian yang kamu catat hari ini sudah mencapai batas. Setelah rugi besar, posisi berikutnya paling sering dibuka terburu-buru.
+Lepas rem
+Tetap istirahat
+Lepas rem rugi?
+Sinyal di HP ini
+Selesai
+Untung
+Jumlah hasil
+Setara uang
+Belum ada sinyal yang selesai
+Tunggu minimal 30 sinyal sebelum menilai. Di bawah itu hasilnya masih kebetulan.
+Yang bisa diharapkan, dari simulasi {a}–{b}
+Sinyal yang untung
+Rata-rata per sinyal
+Rugi beruntun terpanjang
+Penurunan terdalam
+Penurunan itu dalam modal
+Dengan risiko {p}% per sinyal
+{n} hari terakhir
+{n} sinyal dari {k} koin besar, {u}% untung
+{k} koin futures, {n} sinyal, sudah dipotong fee 0.05% tiap sisi, belum termasuk funding dan selisih harga. Hasil nyata biasanya lebih rendah.
+Di {k} koin yang disimpan sampai akhir, rata-ratanya {a} per sinyal, sedangkan aturan lama {b}.
+Unggulnya tipis dan baru terasa dalam jangka panjang: bisa rugi berbulan-bulan dulu.
+Rapor sinyal
+Hari ini kamu mencatat rugi {a} USDT, sudah melewati batas {b} USDT. Sinyal entry ditahan sampai tengah malam.
+Harga besok masih ada. Istirahat sekarang lebih murah daripada satu posisi balasan.
+Oke, berhenti dulu
+Batas rugi hari ini tercapai
+Hasilnya dicatat untuk rem rugi harian. Isi angka dari bursa, pakai tanda minus kalau rugi.
+Hasil akhir
+Hapus saja
+Catat hasil
+{a} sudah ditutup
+Isi dengan angka, contohnya -2.50.
+Posisi dihapus
+Hasil {a} USDT dicatat
+Dekat LQ
+Tanpa SL
+PnL berjalan, {n} posisi
+{p} dari {a} USDT yang dipasang
+Menunggu harga
+Belum ada posisi
+Salin size, margin, avg price, TP, SL, dan LQ dari bursa. Aplikasi menjaga jarak likuidasinya dan mengabari kalau bahaya.
+Hasil hari ini
+{n} posisi ditutup, {p} dari modal. Rem rugi di −{r}.
+Setelan HP, Aplikasi, {a}, Penggunaan baterai: izinkan aktivitas latar belakang dan mulai otomatis.
+Setelan HP, Aplikasi, {a}: nyalakan Mulai otomatis, lalu Penghemat baterai pilih Tanpa pembatasan.
+Setelan HP, Baterai, Konsumsi daya latar belakang: izinkan {a}. Nyalakan juga Mulai otomatis.
+Setelan HP, Baterai, Batas penggunaan latar belakang: masukkan {a} ke Aplikasi yang tidak pernah tidur.
+Cari mulai otomatis atau aktivitas latar belakang di Setelan HP, lalu izinkan {a}.
+Tampilan
+Bahasa
+Ikuti HP
+Tema
+Hitam
+Putih
+Efek kaca
+Penuh
+Ringan
+Kalau gulir terasa berat, pilih Ringan.
+Modal dan pengaman
+Modal trading
+Rem rugi harian
+Sinyal entry ditahan kalau rugi yang kamu catat mencapai batas ini
+Sekitar 3 dari 4 sinyal berakhir di stop. Risiko kecil membuat modal bertahan sampai sinyal yang berjalan jauh datang.
+Sinyal dan notifikasi
+Bekerja walau aplikasi ditutup
+Mati, tidak ada notifikasi
+Kabar siap-siap saat harga masuk zona yang lolos saringan
+Setelah candle 1 jam tutup, lalu dikawal sampai keluar
+Bunyi alarm untuk entry
+Berbunyi walau HP senyap
+Lonjakan volume dan open interest
+Kartu posisi di notifikasi
+Untung rugi bergerak ikut harga, walau pemantau mati
+Penjaga posisi
+Dekat likuidasi, SL, TP, tren berbalik
+Sambungan langsung
+Kabar masuk dalam hitungan detik
+Selalu
+Hanya Wi-Fi
+Tiap 5 menit
+Sambungan langsung mengikuti pair pilihan, posisi, alarm, dan pair yang harganya sudah dekat zona. Pemakaiannya sekitar 20 MB per hari untuk tiap pair.
+Saringan
+Sinyal per hari
+Di luar pair pilihanmu
+Semua yang lolos
+Pair teramai yang dipindai
+Whale mulai
+Volume dalam 1 menit
+Jam tenang
+Notifikasi masuk tanpa bunyi, kecuali bahaya posisi
+Kirim yang tidak lolos saringan
+Hanya untuk pair pilihan. Di uji rata-rata {r}
+Pemindaian 60 pair memakai sekitar 20 sampai 30 MB data per hari.
+Pair pilihan
+Berhenti memantau {a}
+Tambah pair
+Diperiksa lebih dulu, dan tidak dibatasi jumlah sinyalnya.
+Izin di HP ini
+Notifikasi
+Diizinkan
+Belum
+Bebas penghemat baterai
+Ya
+Mulai otomatis
+Kirim notifikasi percobaan
+Data publik dari {n} bursa. Tidak meminta API key dan tidak bisa membuka posisi. Hitungan teknikal, bukan nasihat keuangan.
+Percobaan: {a}
+Seperti ini sinyal entry nanti masuk. Stop dan batas leverage ada di sini. Ini bukan sinyal sungguhan.
+Notifikasi percobaan dikirim
+Izinkan notifikasi dulu
+Dipakai untuk menghitung ukuran posisi dan rem rugi. Isi hanya uang yang siap hilang.
+Simpan
+Isi dengan angka lebih dari 0.
+Tambahkan
+Tambah pair pilihan
+Pair ini sudah ada di daftar.
+Lihat rencana
+Isi size dalam jumlah koin.
+Isi harga rata-rata entry.
+Isi margin dalam USDT.
+Jauh sekali dari harga sekarang. Cek letak titik desimalnya.
+Dengan margin ini leverage jadi {n}x. Cek size atau margin.
+Likuidasi long ada di bawah harga entry.
+Likuidasi short ada di atas harga entry.
+SL long harus lebih rendah dari TP.
+SL short harus lebih tinggi dari TP.
+Semua akun di Binance
+Posisi akun besar di Binance
+Semua akun di Bitget
+{n} koin, {a}–{b}
+puncak terdekat
+harga tertinggi 24 jam
+harga terendah 24 jam
+puncak harian {t}
+dasar harian {t}
+puncak 4 jam {t}
+dasar 4 jam {t}
+puncak 1 jam {t}
+dasar 1 jam {t}
+{s}, diuji di {n} hari berbeda
+EMA {n} candle 1 jam ({p})
+EMA {n} candle 4 jam ({p})
+Fibonacci {n}% ayunan terakhir ({p})
+Fibonacci {n}% sejak {t} ({p})
+VWAP ayunan terakhir ({p})
+VWAP sejak {t} ({p})
+Koreksi
+Pantulan
+Tembus
+Jebol
+Berbalik
+Harga turun ke {z}, lalu candle 1 jam ditutup lagi di atas {b}.
+Harga naik ke {z}, lalu candle 1 jam ditutup lagi di bawah {b}.
+Candle 1 jam ditutup di atas {b}. Tembus sesaat tanpa penutupan belum dihitung.
+Candle 1 jam ditutup di bawah {b}. Tembus sesaat tanpa penutupan belum dihitung.
+Lewati kalau harga sudah di atas {x}.
+Lewati kalau harga sudah di bawah {x}.
+{n} patokan bertemu di zona ini: {l}.
+Zona ini bertumpu pada satu patokan saja, jadi lebih mudah gagal: {a}.
+{z} adalah {l}. Penutupan di atasnya berarti penjual di level itu sudah habis.
+{z} adalah {l}. Penutupan di bawahnya berarti pembeli di level itu sudah habis.
+{b} berjarak 1.6 ATR dari titik terendah terakhir. Kalau dilewati, penurunan ini kehilangan tenaga.
+{b} berjarak 1.6 ATR dari titik tertinggi terakhir. Kalau dilewati, kenaikan ini kehilangan tenaga.
+{b} adalah {l}. Kalau dilewati, pola turun 1 jam rusak.
+{b} adalah {l}. Kalau dilewati, pola naik 1 jam rusak.
+{s}, {p} dari entry atau {n} kali ayunan normal 1 jam.
+Letaknya di bawah dasar {t} ({p}).
+Letaknya di atas puncak {t} ({p}).
+Lebih dekat dari ini mudah tersapu ayunan biasa.
+{p} sedikit di bawah {l}
+{p} sedikit di atas {l}
+{p} proyeksi {n}% dari ayunan terakhir
+{p} proyeksi, belum ada level harga di sini
+Jangan pakai target tetap. Pasang stop awal, lalu geser {g} (6 ATR) di belakang harga terbaik sejak entry. Di uji ({ket}), cara ini menghasilkan {a} per sinyal, sedangkan menutup semua begitu untung 1R hanya {b}. Patokan di atas hanya tempat harga sering tertahan.
+Mutu kuat
+Mutu cukup
+Bukti lemah
+Jangan
+Arahnya tidak searah tren.
+Ayunannya {p} per jam, terlalu liar.
+Harganya sudah naik {p} dalam 7 hari.
+Harganya sudah turun {p} dalam 7 hari.
+Pair ini belum 30 hari di bursa.
+Pair sebaru ini belum ada buktinya di uji.
+Di uji ({ket}), sinyal di kondisi seperti ini rata-rata {r}.
+Bukan sinyal masuk
+Melawan tren. Di uji ({ket}), setup seperti ini rata-rata {r}. Pakai sebagai tanda keluar untuk posisi yang searah tren lama.
+Arah belum jelas. Di uji ({ket}), setup seperti ini rata-rata {r}.
+Jangan entry dulu
+Tidak lolos saringan.
+Tunggu ayunannya turun di bawah {p} per jam.
+Tunggu harganya tenang beberapa hari.
+Di uji ({ket}): {n} sinyal, {u}% untung, rata-rata {r} per sinyal setelah fee.
+Long tanpa tren 1 jam yang jelas (ADX {a}, batasnya {b}) nyaris impas.
+Searah tren, ayunan {p} per jam, belum lari jauh.
+Sekitar 3 dari 4 sinyal berakhir di stop, untungnya datang dari yang berjalan jauh.
+Riwayat pair ini terlalu pendek untuk menghitung rekam jejaknya sendiri.
+Dalam {n} hari terakhir setup ini belum pernah terpicu dan lolos saringan di pair ini.
+{h} hari terakhir di pair ini, yang lolos saringan: {n} sinyal, {u} untung, rata-rata {r} setelah fee.
+Sampelnya kecil, jangan jadikan pegangan.
+Candle 1 jam ditutup di bawah {x} sebelum pemicu muncul.
+Candle 1 jam ditutup di atas {x} sebelum pemicu muncul.
+Setelah tembus, candle 1 jam kembali ditutup di bawah {x}. Itu tembus palsu.
+Setelah tembus, candle 1 jam kembali ditutup di atas {x}. Itu tembus palsu.
+Harga kembali di bawah {x}.
+Harga kembali di atas {x}.
+Menunggu. Harga perlu naik {p} lagi.
+Menunggu. Harga perlu turun {p} lagi.
+Harga ada di zona. Tunggu candle 1 jam ditutup di atas {x}.
+Harga ada di zona. Tunggu candle 1 jam ditutup di bawah {x}.
+Gugur. Harga sudah melewati stop.
+Harga melewati zona. Menunggu kembali ke atas {x}.
+Harga melewati zona. Menunggu kembali ke bawah {x}.
+Harga sudah lewat batas. Tunggu candle 1 jam ditutup pukul {j}.
+data kurang
+naik kuat
+naik
+datar
+turun
+turun kuat
+Tren: {a}.
+Setup beli aktif sejak {j}
+Setup long aktif sejak {j}
+Setup short aktif sejak {j}
+Candle 1 jam ditutup di atas {b}, entry {e}.
+Candle 1 jam ditutup di bawah {b}, entry {e}.
+Harga masih di sekitar entry.
+Harga sudah {r} searah posisi.
+Harga berbalik {r} dari entry, belum menyentuh stop.
+Entry dianggap terlambat lewat {a}, dan salah kalau menyentuh {b}.
+Bukti lemah: long seperti ini nyaris impas di uji.
+Arah belum jelas
+Candle 1 jam: {a}, 4 jam: {b}, harian: {c}. Di uji ({ket}), setup tanpa arah jelas hanya {r} per sinyal. Lebih baik menunggu.
+Terlalu liar untuk entry
+Sudah lari jauh, jangan dikejar
+Pair terlalu baru
+Belum waktunya beli
+Tren turun. Yang ditunggu: candle 1 jam ditutup di atas {a}. Kalau sudah pegang koinnya, batas keluar ada di {b}.
+Harga ada di zona short
+Harga ada di zona beli
+Harga ada di zona long
+Zona {z}. Belum entry sampai candle 1 jam ditutup di atas {b}. Penutupan berikutnya pukul {j}.
+Zona {z}. Belum entry sampai candle 1 jam ditutup di bawah {b}. Penutupan berikutnya pukul {j}.
+Dua tempat masuk: koreksi ke {z}, atau candle 1 jam ditutup di atas {b}.
+Dua tempat masuk: pantulan ke {z}, atau candle 1 jam ditutup di bawah {b}.
+Tempat masuk: koreksi ke {z}.
+Tempat masuk: pantulan ke {z}.
+Tempat masuk: candle 1 jam ditutup di atas {b}.
+Tempat masuk: candle 1 jam ditutup di bawah {b}.
+Belum ada entry di {p}
+Bukti long di sini lemah karena tren 1 jam belum jelas.
+15 mnt
+RSI 1 jam {v}.
+Jenuh beli, tetapi ini bukan alasan untuk short. Di uji ({ket}), sinyal searah tren yang lolos saringan justru lebih baik saat RSI di atas 70: rata-rata {r}. Yang berbahaya adalah harga yang sudah lari jauh, bukan RSI-nya.
+Jenuh jual. Pantulan bisa datang kapan saja, tetapi tren turun sering tetap jenuh jual berhari-hari. Tunggu harga menutup di atas level, jangan menebak dasar.
+Pembeli lebih kuat, belum jenuh. Selama bertahan di atas 50, koreksi cenderung dibeli.
+Penjual lebih kuat, belum jenuh. Selama tertahan di bawah 50, pantulan cenderung dijual.
+Seimbang. RSI tidak memberi arah di sini.
+Di 1 jam harga {p} di atas EMA 20 ({e}), setara {n} ayunan normal.
+Di 1 jam harga {p} di bawah EMA 20 ({e}), setara {n} ayunan normal.
+EMA 20 di atas EMA 50 ({e}): urutannya masih naik.
+EMA 20 di bawah EMA 50 ({e}): urutannya masih turun.
+Persen di tabel adalah jarak harga penutupan ke garis EMA.
+Data 4 jam belum cukup untuk EMA 50.
+EMA 50 candle 4 jam ada di {e}. Selama harga di atasnya, penurunan masih dihitung koreksi.
+EMA 50 candle 4 jam ada di {e}. Selama harga di bawahnya, kenaikan masih dihitung pantulan.
+Pair ini belum punya cukup candle untuk EMA 200.
+EMA 200 candle 1 jam ada di {e}. Jarak sejauh ini jarang bertahan lama, tetapi tidak memberi tahu kapan harga kembali.
+EMA 200 candle 1 jam ada di {e}. Dipakai sebagai batas tren besar.
+Naik
+Turun
+Tanda + berarti dorongannya membesar, − berarti mengecil.
+Di 1 jam dorongan naik masih bertambah.
+Di 1 jam dorongan naik mulai melemah. Ini peringatan awal, bukan sinyal keluar.
+Di 1 jam dorongan turun masih bertambah.
+Di 1 jam dorongan turun mulai melemah. Ini peringatan awal, bukan sinyal keluar.
+ADX mengukur kuatnya tren, bukan arahnya.
+Di 1 jam {v}: tren sangat kuat.
+Di 1 jam {v}: tren jelas.
+Di 1 jam {v}: tren lemah, harga cenderung bolak-balik.
+Dikuasai pembeli (+DI {a}, −DI {b}).
+Dikuasai penjual (+DI {a}, −DI {b}).
+Di atas
+Di bawah
+0% berarti di pita bawah, 100% di pita atas. Pita 1 jam: {a} sampai {b}.
+Harga menutup di luar pita atas: dorongan kuat, koreksi ke tengah pita ({m}) wajar terjadi.
+Harga menutup di luar pita bawah: tekanan jual kuat, pantulan ke tengah pita ({m}) wajar terjadi.
+Harga masih di dalam pita.
+Ayunan normal satu candle. Di 1 jam {a} atau {p}. Stop yang lebih dekat dari ini mudah tersapu. Semua jarak stop di aplikasi ini diukur dengan ATR.
+Dibanding rata-rata 20 candle sebelumnya.
+Candle 1 jam terakhir {n} kali: ramai, gerakannya didukung transaksi.
+Candle 1 jam terakhir {n} kali: sepi, gerakan mudah berbalik.
+Candle 1 jam terakhir {n} kali: biasa.
+Harga rata-rata semua transaksi sejak {t} adalah {v}.
+Pembeli sejak saat itu rata-rata untung {p}, jadi banyak yang bisa ambil untung.
+Pembeli sejak saat itu rata-rata rugi {p}, jadi banyak yang ingin keluar saat pantulan.
+Long membayar short.
+Short membayar long.
+Tidak ada yang membayar.
+Posisi long 100 USDT kena {u} USDT tiap {h} jam.
+Posisi short 100 USDT kena {u} USDT tiap {h} jam.
+Ini mahal: {p} per hari, posisi searah kerumunan digerogoti kalau ditahan lama.
+Masih murah.
+Selisih ke spot
+Harga futures lebih mahal dari spot: pembeli futures yang mendorong, bukan pembeli koin asli.
+Harga futures lebih murah dari spot: penjual futures sedang menekan.
+Open interest {b}
+Nilai posisi yang masih terbuka di {b}.
+Kecil: order besar mudah menggeser harga dan melewati stop.
+Open interest Binance, 24 jam
+Naik bersama harga: posisi baru masuk mendorong kenaikan.
+Naik saat harga turun: short baru masuk, atau long menambah posisi rugi.
+Turun saat harga naik: kenaikan banyak berasal dari short yang menutup posisi, tenaganya cepat habis.
+Turun bersama harga: long keluar.
+Kerumunan condong long. Di tren turun, stop dan likuidasi mereka menambah tekanan jual.
+Kerumunan condong long. Penurunan kecil bisa memicu likuidasi berantai.
+Kerumunan condong short. Di tren naik, short yang terlikuidasi ikut mendorong harga naik.
+Kerumunan condong short. Kenaikan kecil bisa memicu short squeeze.
+Seimbang, tidak ada sisi yang terlalu ramai.
+Setelah kenaikan harian {p} atau lebih
+Setelah penurunan harian {p} atau lebih
+kejadian di pair ini, 3 hari kemudian harga lebih rendah. Median perubahan {m}.
+kejadian di pair ini, 3 hari kemudian harga lebih tinggi. Median perubahan {m}.
+Sampelnya kecil, jadi pakai sebagai gambaran risiko, bukan ramalan.
+Harga sudah melewati likuidasi
+LQ {a}, harga {b}. Posisi ini kemungkinan sudah ditutup bursa.
+Cek di aplikasi bursa, lalu perbarui angkanya di sini.
+di bawah dasar 1 jam {t}
+di atas puncak 1 jam {t}
+6 ATR dari harga terbaik 24 jam terakhir
+2 ATR dari harga sekarang
+LQ {a}, {p} dari harga atau {n} kali ayunan 1 jam.
+Likuidasi jauh
+Likuidasi terlalu dekat
+Likuidasi dijaga SL
+Likuidasi belum dijaga SL
+SL kena lebih dulu selama ordernya jalan.
+Harga sudah melewati SL
+SL {a}, harga {b}. Kalau posisinya masih terbuka, SL-mu tidak jalan.
+Cek order SL di bursa sekarang. Kalau posisinya masih terbuka, tutup, atau pasang SL baru di {a}.
+SL tidak akan sempat jalan
+SL {a} ada di balik likuidasi {b}. Bursa menutup posisi lebih dulu dan seluruh margin hilang.
+Belum ada SL
+Tidak ada yang menghentikan rugi kalau harga turun terus.
+Tidak ada yang menghentikan rugi sampai likuidasi.
+SL terlalu mepet
+SL {a} hanya {n} kali ayunan 1 jam dari harga, bisa tersapu candle biasa. Kalau kena, hasilnya {u}.
+SL terpasang
+SL {a}, {p} dari harga. Kalau kena, hasilnya {u}.
+Pasang SL di {a}, {d}. Kalau kena, hasilnya {u}.
+Jauhkan likuidasi ke {a}: tambah margin {m} USDT, atau kecilkan size ke {s}.
+Jauhkan likuidasi ke {a}: tambah margin {m} USDT.
+Isi modalmu supaya risikonya bisa dinilai
+Kalau SL kena, kamu kehilangan {a} USDT. Modal yang tercatat masih angka bawaan {m} USDT, ubah di Setelan.
+Yang dipertaruhkan seluruh margin: {a} USDT. Modal yang tercatat masih angka bawaan {m} USDT, ubah di Setelan.
+Risikonya besar untuk modalmu
+Risikonya kecil untuk modalmu
+Kalau SL kena, kamu kehilangan {a} USDT, {p} dari modal {m}.
+Yang dipertaruhkan seluruh margin: {a} USDT, {p} dari modal {m}.
+Kecilkan size ke {s}. Rugi di SL jadi {a} USDT, 2% dari modal.
+Searah tren
+Tren sekarang: {a}.
+Alasan bertahan hilang kalau candle 1 jam ditutup di bawah {x}.
+Alasan bertahan hilang kalau candle 1 jam ditutup di atas {x}.
+Melawan tren
+Tren sekarang: {a}. Di uji ({ket}), setup lawan tren rata-rata {r}.
+Jangan tambah posisi. Pertimbangkan keluar kalau candle 1 jam ditutup di bawah {x}.
+Jangan tambah posisi. Pertimbangkan keluar kalau candle 1 jam ditutup di atas {x}.
+Jangan tambah posisi selama melawan tren.
+Arah pasar belum jelas
+Tren tidak membantu maupun melawan posisimu.
+Ayunannya liar
+Ayunannya wajar
+Harga bergerak sekitar {p} per jam. SL bisa terisi di harga yang lebih buruk saat harga melompat.
+Harga bergerak sekitar {p} per jam.
+Jangan hapus SL walau mepet. Kalau mau lebih longgar, titiknya {a} ({d}), dan kecilkan size supaya ruginya tetap sama.
+Geser SL dari {a} ke {b}, 6 ATR dari harga terbaik 24 jam terakhir.
+Itu mengunci {u}.
+Rugi maksimal mengecil dari {a} ke {b} USDT.
+Harga sudah melewati TP
+TP {a}, harga {b}.
+Cek di bursa apakah order TP-mu sudah terisi.
+Ada penghalang sebelum TP
+{z} adalah {l}. TP {a} ada di baliknya.
+TP di {b} lebih mungkin terisi, tepat sebelum penghalang. Hasilnya {u}.
+Risiko lebih besar dari untung
+Dari harga entry, TP hanya {n} kali jarak SL. Posisi seperti ini harus benar lebih dari {p}% supaya impas.
+TP terpasang
+TP {a}, {p} dari harga. Kalau kena, hasilnya {u}.
+Itu {n} kali jarak SL dari entry.
+Belum ada TP
+Penghalang berikutnya {z} ({l}). Kalau ditutup di {a}, hasilnya {u}.
+Tidak masalah selama SL digeser mengikuti harga.
+Titik impas {a}
+Sudah termasuk fee buka dan tutup. Harga sudah melewatinya.
+Sudah termasuk fee buka dan tutup. Harga belum sampai ke sana.
+Kamu membayar funding
+Kamu menerima funding
+Sekitar {a} USDT per hari, {p} dari margin, selama funding tetap seperti sekarang.
+Kalau harga berbalik, SL di {b} tetap menyisakan untung {a} USDT.
+Kalau salah arah, ruginya sekitar {a} USDT karena berhenti di SL {b}.
+Kalau salah arah, ruginya tidak ada batasnya karena SL belum jalan.
+Kalau salah arah, seluruh margin {a} USDT bisa hilang.
+Posisi ini cukup aman
+Posisi ini perlu dijaga
+Posisi ini belum aman
+{a} dari {b} hal yang diperiksa bermasalah.
+Semua yang diperiksa baik.
+Aman di sini berarti ruginya terjaga, bukan pasti untung.
+Belum ada yang perlu diubah. Biarkan SL bekerja, aplikasi mengabari kalau keadaannya berubah.
+Dari Evenkeel. Hitungan teknikal, bukan nasihat keuangan.
+RSI jenuh jual
+Tidak ada koin dengan RSI di bawah 30 sekarang.
+RSI jenuh beli
+Tidak ada koin dengan RSI di atas 70 sekarang.
+Persilangan bullish
+Tidak ada persilangan bullish di dua candle terakhir.
+Persilangan bearish
+Tidak ada persilangan bearish di dua candle terakhir.
+sudah tutup
+belum tutup
+Penjelasan
+Kap pasar
+Live, {n} koin
+Mengambil candle, {a} dari {n} koin
+Peta RSI
+Peta MACD
+Kap pasar (USD)
+Volume 24 jam (USDT)
+RSI membandingkan besar kenaikan dan penurunan di 14 candle terakhir. Di bawah 30 berarti penurunannya sudah jauh, di atas 70 berarti kenaikannya sudah jauh.
+24 jam setelahnya, harga naik
+Setelah RSI turun ke bawah 30
+Setelah RSI naik ke atas 70
+Kapan saja
+Bedanya tipis. Jadi RSI bukan tanda beli atau jual, dan koin yang RSI-nya 90 masih bisa naik lagi. Pakai halaman ini untuk mencari koin yang geraknya ekstrem, lalu lihat rencananya sebelum masuk.
+MACD mengukur jarak dua rata-rata harga. Persilangan terjadi saat garis MACD memotong garis sinyalnya. N-MACD adalah jarak kedua garis itu dibagi harga, supaya koin murah dan mahal bisa dibandingkan.
+Setelah persilangan bullish
+Setelah persilangan bearish
+Hasilnya hampir sama dengan melempar koin, jadi persilangan saja tidak cukup untuk masuk. Persilangan di candle yang belum tutup juga masih bisa batal.
+Dihitung dari {k} koin futures, {n} candle 4 jam, 2020 sampai 2026.
+Cara membaca RSI
+Cara membaca MACD
+Koin dengan volume terbesar
+Sangat takut
+Takut
+Netral
+Serakah
+Sangat serakah
+Pasar naik kuat
+Pasar cenderung naik
+Pasar belum punya arah
+Pasar cenderung turun
+Pasar turun kuat
+BTC {t}, dan {p}% koin naik hari ini.
+BTC naik tapi kebanyakan koin tidak ikut, jadi long di altcoin tetap berisiko.
+Koin lain masih naik saat BTC turun. Biasanya tidak bertahan kalau BTC turun lebih jauh.
+Short di pair mana pun melawan arus pasar.
+Long di pair mana pun melawan arus pasar.
+Di kondisi begini banyak tembusan palsu. Ukuran kecil atau menunggu lebih aman.
+Funding tinggi: posisi long terlalu ramai dan mudah tersapu.
+Funding negatif: posisi short terlalu ramai, lonjakan naik mendadak lebih mungkin.
+Support
+Resistance
+Takut dan serakah
+kemarin {n}
+Koin naik
+Kebanyakan turun
+Cenderung turun
+Berimbang
+Cenderung naik
+Kebanyakan naik
+{a} dari {n} koin
+Dominasi BTC
+Dominasi ETH
+Funding tengah
+Kekuatan sektor
+Lihat semua
+Gerak 24 jam koin yang tengah di tiap sektor. Ketuk untuk melihat koinnya.
+Funding paling miring
+Long bayar
+long terlalu ramai
+Short bayar
+short terlalu ramai
+Tidak ada
+Funding dibayar tiap beberapa jam oleh sisi yang ramai ke sisi yang sepi. Makin miring, makin mahal menahan posisi searah kerumunan.
+30 hari
+Struktur di rentang besar belum terbentuk. Tunggu harga menembus puncak atau dasar terakhir.
+Struktur 1 jam dan 4 jam sama-sama naik. Long searah struktur, short melawannya.
+Struktur 1 jam dan 4 jam sama-sama turun. Short searah struktur, long melawannya.
+Struktur 4 jam masih naik tetapi 1 jam sedang turun: ini koreksi, belum tentu berbalik.
+Struktur 4 jam masih turun tetapi 1 jam sedang naik: ini pantulan, belum tentu berbalik.
+Belum jelas
+BOS naik di {p}, {w} lalu
+BOS turun di {p}, {w} lalu
+CHoCH naik di {p}, {w} lalu
+CHoCH turun di {p}, {w} lalu
+Berbalik kalau tutup di bawah {p}.
+Berbalik kalau tutup di atas {p}.
+Struktur pasar
+Tembusan saja bukan tanda masuk: di uji {k} koin, 24 jam setelah BOS 1 jam harga lanjut searah hanya di {p}% kejadian.
+Rentang profil
+Kini
+Harga di atas area nilai, jadi lebih mahal dari tempat 70% transaksi terjadi. Banyak trader memakai {a} dan {b} sebagai support.
+Harga di bawah area nilai, jadi lebih murah dari tempat 70% transaksi terjadi. Banyak trader memakai {a} dan {b} sebagai resistance.
+Harga di dalam area nilai, tempat 70% transaksi terjadi. Batasnya {a} dan {b}.
+Di uji {k} koin, harga yang jaraknya lebih dari 2% dari POC kembali ke sana dalam 3 hari di {p}% kejadian.
+{a} bergerak sendiri. Arah BTC tidak banyak membantu membaca pair ini.
+Kalau BTC turun 1%, {a} biasanya turun sekitar {b}%. Lihat BTC dulu sebelum masuk.
+{a} cenderung bergerak berlawanan dengan BTC minggu ini.
+Hubungan dengan BTC
+Korelasi 7 hari
+Besar ayunan
+per candle 1 jam
+Lebih liar dari {p}% waktu dalam {n} hari terakhir. Stop harus lebih lebar, jadi ukuran posisinya harus lebih kecil.
+Lebih tenang dari {p}% waktu dalam {n} hari terakhir. Ayunan yang menyempit sering diikuti gerakan besar, arahnya belum tentu.
+Ayunannya wajar dibanding {n} hari terakhir.
+Belum bisa dihitung
+Puncak dan dasar yang makin tinggi: struktur naik.
+Puncak dan dasar yang makin rendah: struktur turun.
+Harga menutup candle melewati puncak atau dasar terakhir searah tren. Tren berlanjut.
+Tembusan pertama yang melawan tren. Tanda awal berbalik, sering juga gagal.
+Di uji {k} koin, 24 jam setelah BOS harga bergerak searah di {a}% kejadian, dan setelah CHoCH di {b}%. Gunanya bukan untuk masuk, tetapi untuk tahu di harga mana analisamu terbukti salah.
+Cara membaca struktur
+4 hari
+16 hari
+Order book
+Order book {b} belum bisa dibuka. Dicoba lagi otomatis.
+Antrean beli
+Antrean jual
+USDT yang mengantre dalam jarak {p} dari harga.
+Dua sisi seimbang.
+Antrean beli {n}x lebih tebal.
+Antrean jual {n}x lebih tebal.
+{n}x lebih tebal dari sekitarnya
+Selisih harga beli dan jual terbaik
+Tembok jual
+Tembok beli
+Order market {a} USDT
+Harga yang kamu dapat dibanding harga tengah
+tidak cukup
+beli {p}
+jual {p}
+Tembok bisa ditarik kapan saja, jadi jangan dijadikan satu-satunya alasan masuk.
+Beli dan jual agresif
+Order market saja: siapa yang rela mengejar harga.
+Dibeli
+Dijual
+Live dari {n} bursa, {m} menit sejak tab ini dibuka.
+Rentang
+Riwayatnya hanya tersedia untuk koin yang ada di Binance. Hitungan live di atas tetap berjalan.
+Riwayat dari Binance belum terambil. Dicoba lagi otomatis.
+Harga membuat puncak baru, tapi pembeli agresif tidak ikut bertambah. Kenaikannya mulai kehabisan pendorong.
+Harga membuat dasar baru, tapi penjual agresif tidak ikut bertambah. Tekanan jualnya mulai berkurang.
+Kenaikan didorong pembeli agresif.
+Harga naik walau penjual agresif lebih banyak: ada pembeli besar yang menampung lewat antrean.
+Harga turun walau pembeli agresif lebih banyak: ada penjual besar yang menahan lewat antrean.
+Penurunan didorong penjual agresif.
+sekarang
+CVD adalah jumlah pembelian agresif dikurangi penjualan agresif, dari {b}.
+{p} lagi
+naik sampai {h}
+turun sampai {h}
+Sudah berbunyi {j}
+Menunggu
+Hapus alarm
+Zona long
+Zona short
+Batas tembus
+Pantau {a}
+Zona, sinyal entry, dan whale di pair ini
+Kabari kalau harga menyentuh
+Pasang alarm
+Berbunyi sekali, walau aplikasi ditutup, selama pemantau menyala.
+Harganya memakai futures MEXC.
+Alarm harga hanya untuk pair yang ada di futures MEXC.
+Harga ini sama dengan harga sekarang.
+Terlalu jauh dari harga sekarang. Cek komanya.
+Paling banyak {n} alarm. Hapus satu dulu.
+Alarm dipasang di {h}
+Sinyal aplikasi
+Analisa sendiri
+Ikut orang lain
+Takut ketinggalan
+Membalas rugi
+Baru {n} posisi. Kesimpulannya mulai berarti setelah sekitar 20 posisi.
+Kamu benar di {p}% posisi, tapi sekali rugi rata-ratanya {x}x sekali untung. Yang harus diperbaiki ukuran ruginya: pasang SL dan jangan digeser menjauh.
+Untung rata-ratamu sudah lebih besar dari ruginya, tapi hanya {p}% posisi yang untung. Dengan rasio ini kamu butuh minimal {q}%. Kurangi jumlah entry, ambil yang lolos saringan saja.
+Hanya {p}% posisi yang untung dan ruginya rata-rata lebih besar. Berhenti dulu, lalu coba lagi dengan ukuran paling kecil.
+Totalnya untung karena satu posisi ({a}). Tanpa itu hasilnya rugi, jadi belum bisa disebut konsisten.
+Totalnya untung, dengan {p}% posisi yang untung. Pertahankan ukuran risikonya, jangan dinaikkan karena sedang menang.
+Hasil kumulatif
+{n} posisi, {p}% untung
+Belum ada catatan
+Setiap posisi yang kamu tutup dan catat hasilnya masuk ke sini. Dari situ kelihatan di mana uangnya bocor.
+Hasil {n} posisi
+Posisi untung
+Rata untung
+Rata rugi
+Untung : rugi
+Profit factor
+Rugi beruntun
+Dengan untung : rugi {a}, kamu impas kalau minimal {b}% posisi untung.
+Menurut alasan masuk
+Menurut arah
+Semua catatan
+Bagikan sebagai CSV
+Kenapa kamu masuk?
+Hasil
+Harga saat dicatat
+Hapus catatan
+Jurnal disalin
+Suka
+Bakal naik
+Panas
+Lucu
+Bakal turun
+Tidak ada sambungan. Coba lagi.
+Sesi masuk berakhir. Masuk lagi.
+Ditolak server. Tunggu beberapa detik, lalu coba lagi.
+Gagal: {e}
+Masuk dibuka di browser, di halaman Google yang resmi. Nama, foto, dan emailmu tersimpan di data login Evenkeel. Email tidak ditampilkan ke pengguna lain.
+Evenkeel tidak pernah meminta API key bursa, seed phrase, atau password dompet.
+Masuk dengan Google
+Masuk ke Komunitas
+Permintaan masuk sudah kedaluwarsa. Coba lagi.
+Gagal masuk. Coba lagi.
+Masuk sebagai {n}
+Nama panggilan
+3 sampai 20 huruf, angka, titik, atau garis bawah. Nama ini yang dilihat orang lain, bukan nama Google-mu.
+Tampilkan foto Google
+Ubah profil
+Pilih nama panggilan
+Pakai 3 sampai 20 huruf, angka, titik, atau garis bawah, diawali huruf atau angka.
+Nama itu tidak boleh dipakai.
+Nama itu sudah dipakai orang lain.
+Profil disimpan
+Profil, nama, semua postingan, dan daftar ikutmu dihapus permanen. Balasanmu di postingan orang lain tetap ada tanpa nama. Posisi dan pengaturan di HP ini tidak ikut terhapus.
+Hapus akun komunitas
+Hapus akun?
+Akun komunitas dihapus
+Isinya sudah dihapus. Untuk menghapus akunnya, keluar, masuk lagi, lalu ulangi.
+Lihat profilku
+Ubah nama dan foto
+Orang yang diblokir ({n})
+Sudah keluar
+Buka blokir
+Orang yang diblokir
+Akun dihapus
+Pilihan lain
+Disembunyikan dari orang lain karena {n} laporan.
+Hati-hati penipuan. Jangan buka tautan atau kirim koin ke orang yang kamu kenal dari sini.
+Reaksi, {n}
+Balasan, {n}
+Menyambung lagi
+Masuk dulu
+Postingan orang yang kamu ikuti tampil di sini.
+Komunitas belum bisa dimuat
+Cek internetmu. Aplikasi mencoba lagi sendiri.
+Belum ada postingan
+Ikuti orang dari profilnya, dengan mengetuk namanya.
+Jadilah yang pertama
+Tulis pendapatmu tentang pasar atau satu koin.
+Apa pendapatmu? Tulis $BTC untuk menandai koin.
+Isi postingan
+Arah
+Koin (boleh kosong)
+Posting
+Semua orang bisa membacanya. Jangan tulis data pribadi.
+Nama koin tidak dikenali
+Terkirim
+Tulis balasan
+Kirim balasan
+Postingan ini sudah dihapus
+Hapus balasan
+Belum ada balasan.
+Diblokir. Postingannya tidak tampil lagi.
+Blokir dibuka
+Postingan dan semua balasannya dihapus permanen.
+Hapus postingan
+Hapus postingan?
+Postingan dihapus
+Penipuan
+Spam atau iklan
+Hinaan atau ancaman
+Lainnya
+Setelah {n} laporan, postingan disembunyikan dari semua orang.
+Kenapa dilaporkan?
+Terima kasih, laporanmu diterima
+Kamu sudah melaporkan postingan ini
+Laporkan
+Blokir orang ini
+Larang orang ini memposting
+Pilihan
+Orang ini tidak bisa memposting lagi
+Profil
+Berhenti mengikuti
+Ikuti
+{n} pengikut
+Diskusi {a}
+Tulis
+Belum ada yang membahas {a}
+Trending
+Mengikuti
+Harga {p}
+Harga {a}, entry {b}
+Harga terakhir pukul {j}
+tersentuh
+{n} {h}, tersentuh
+{n} {h}, {x} lagi
+(perkiraan)
+Kartu posisi mengikuti harga
+Memantau posisi kamu
+Memantau {n} pair favorit dan {r} pair teramai
+Memantau {n} pair favorit
+Memantau {r} pair teramai
+Pengecekan pertama sedang berjalan
+Dicek {j}. 24 jam ini: {e} sinyal entry, {p} whale alert
+Bagikan analisa
+Status pemantauan
+Tanda bahwa Evenkeel sedang memantau
+Harga masuk, stop, dan target
+Sinyal entry, bunyi alarm
+Sama seperti sinyal entry, tetapi berbunyi alarm walau HP senyap
+Lanjutan dari sinyal entry: kapan stop digeser dan kapan keluar
+Harga masuk zona long atau short yang lolos saringan
+Harga menyentuh angka yang kamu pasang
+Transaksi besar dan perubahan open interest
+Bahaya posisi
+Likuidasi, SL, TP, dan tren berbalik
+Kartu posisi
+Untung rugi dan jarak stop, ikut harga
+Kabar saat jam tenang
+Masuk tanpa bunyi
+Berhenti memantau
+Posisi {p}
+Buka
+Sembunyikan
+{p} naik sampai {h}
+{p} turun sampai {h}
+Alarm harga yang kamu pasang tersentuh pukul {j}.
+Harga {a}.
+Harga belum banyak bergerak, arahnya belum terlihat.
+Harga belum banyak bergerak.
+Harga ikut naik: posisi baru masuk dari sisi pembeli.
+Harga turun: posisi baru masuk dari sisi penjual.
+Harga naik: banyak short yang menutup posisi.
+Harga turun: banyak long yang keluar.
+Posisi besar masuk di {p}, {u} USDT
+Posisi besar keluar dari {p}, {u} USDT
+Open interest {o} dalam {n} menit, harga {d} ke {h}.
+Sumber: {b}.
+Whale beli {p}, {u} USDT dalam 1 menit
+Whale jual {p}, {u} USDT dalam 1 menit
+Transaksi besar di {p}, {u} USDT dalam 1 menit
+{n}x volume normal.
+{b}% transaksinya dari sisi beli.
+Pukul {j} harga {d} ke {h}.
+Sekarang {h}.
+Ini info, bukan sinyal entry.
+PnL sekitar {u} USDT.
+Harga {a}, LQ {b} (perkiraan).
+Harga {a}, LQ {b}.
+Harga {p} melewati likuidasi
+Posisi long kemungkinan sudah ditutup bursa. Cek sekarang.
+Posisi short kemungkinan sudah ditutup bursa. Cek sekarang.
+{p} tinggal {x} dari likuidasi
+Satu candle 1 jam biasa bergerak {x}.
+{p} menyentuh SL {h}
+Pastikan order SL posisi long-mu sudah jalan.
+Pastikan order SL posisi short-mu sudah jalan.
+{p} menyentuh TP {h}
+Pastikan order TP posisi long-mu sudah terisi.
+Pastikan order TP posisi short-mu sudah terisi.
+{p} masuk zona long {z}
+{p} masuk zona short {z}
+Harga {a}. Belum entry: tunggu candle 1 jam tutup pukul {j} di atas {b}.
+Harga {a}. Belum entry: tunggu candle 1 jam tutup pukul {j} di bawah {b}.
+Stop {a} ({p}).
+{p} menembus {h}
+Harga {a}. Baru sah kalau candle 1 jam tutup pukul {j} di atas {b}. Kalau sah, notifikasi entry menyusul.
+Harga {a}. Baru sah kalau candle 1 jam tutup pukul {j} di bawah {b}. Kalau sah, notifikasi entry menyusul.
+Mutu lemah: long tanpa tren jelas belum terbukti untung di uji.
+Long {p}, entry {h}
+Short {p}, entry {h}
+Candle 1 jam {j} memantul dari zona {z}, tren {t}.
+Candle 1 jam {j} tertolak di zona {z}, tren {t}.
+Candle 1 jam {j} tutup di atas {z}, tren {t}.
+Candle 1 jam {j} tutup di bawah {z}, tren {t}.
+Tidak ada target tetap: stop digeser mengikuti harga, dan aplikasi mengabari kapan geser serta kapan keluar.
+Lewati kalau harga sudah di atas {h}. Leverage paling tinggi {n}x.
+Lewati kalau harga sudah di bawah {h}. Leverage paling tinggi {n}x.
+Tidak lolos saringan: {s}.
+Sudah ada {n} sinyal lain yang masih jalan. Lewati yang ini kalau kamu sudah ikut semuanya: mengikuti semua sinyal sekaligus membuat rugi beruntun jauh lebih dalam.
+Tren {p} melawan posisi long-mu
+Tren {p} melawan posisi short-mu
+Tren sekarang {t}, candle 1 jam tutup di {h}. Buka aplikasi untuk melihat batas keluarnya.
+pair ini belum 30 hari di bursa
+ayunannya {p} per jam, terlalu liar
+harganya sudah bergerak {p} dalam 7 hari
+arahnya belum jelas
+Geser stop {p} ke {h}
+Untung terkunci {r}.
+Stop long sudah melewati harga entry {e}, jadi sinyal ini tidak bisa rugi lagi.
+Stop short sudah melewati harga entry {e}, jadi sinyal ini tidak bisa rugi lagi.
+Harga {a}, hasil berjalan {r}. Pindahkan order SL di bursa ke {h}.
+Tutup long {p}, sudah 30 hari, hasil {r}
+Tutup short {p}, sudah 30 hari, hasil {r}
+Keluar dari long {p} di {h}, hasil {r}
+Keluar dari short {p} di {h}, hasil {r}
+Stop long {p} kena di {h}, hasil {r}
+Stop short {p} kena di {h}, hasil {r}
+Entry {e}. Stop geser sudah tersentuh, jadi sisa posisi sebaiknya ditutup.
+Entry {e}. Rugi ini sudah dihitung dari awal: sekitar 3 dari 4 sinyal memang berakhir di stop. Jangan membalas dengan posisi baru yang lebih besar.

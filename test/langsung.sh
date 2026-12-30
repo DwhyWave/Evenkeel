@@ -1,0 +1,2 @@
+set -e; cd "$(dirname "$0")/.."; J=/usr/share/java/json-android.jar; rm -rf /tmp/pl; mkdir -p /tmp/pl
+javac -nowarn -Xlint:-options -encoding UTF-8 -source 8 -target 8 -cp $J -d /tmp/pl android/java/id/bedahpair/app/{Mesin,Bahasa,Pantau,Sumber,Ganda,Jaring,Kabel,Langsung,Kartu}.java test/UjiLangsung.java test/UjiSumber.java 2>&1 | grep -E -A3 "error" || true; java -Dfile.encoding=UTF-8 -cp /tmp/pl:$J id.bedahpair.app.UjiLangsung 2>&1 | grep -v "^Picked"; java -Dfile.encoding=UTF-8 -cp /tmp/pl:$J id.bedahpair.app.UjiSumber 2>&1 | grep -v "^Picked"

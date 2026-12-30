@@ -1,0 +1,1 @@
+set -e; cd "$(dirname "$0")/.."; node test/kembar.js; rm -rf /tmp/kj; mkdir -p /tmp/kj; javac -nowarn -encoding UTF-8 -d /tmp/kj android/java/id/bedahpair/app/Mesin.java test/Kembar.java 2>&1 | grep -E "error|\^" || true; java -cp /tmp/kj id.bedahpair.app.Kembar 2>/dev/null

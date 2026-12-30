@@ -1,0 +1,6 @@
+// menulis rencana dari mesin JS untuk dibandingkan dengan mesin Java
+const E=require('../src/engine.js'),fs=require('fs');const R='/home/claude/work/real/',R2='/home/claude/work/real2/';const out=[];
+for(const nm of ['BTCUSD','ETHUSD','XRPUSD','EOSUSD','NEOUSD','IOTUSD','LTCUSD','MAGMA','SOLUSDT','DOGEUSDT']){const d=JSON.parse(fs.readFileSync((fs.existsSync(R+nm+'.json')?R:R2)+nm+'.json'));if(/USDT/.test(nm))for(const k of ['h1','d1'])for(const q in d[k])d[k][q]=d[k][q].slice(k==='h1'?-9000:-900);const x=E.siapkan(d.h1,d.d1),n=d.h1.t.length;
+ fs.writeFileSync('/tmp/k_'+nm+'.txt',[d.h1,d.d1].map(s=>s.t.length+'\n'+s.t.map((t,i)=>[t,s.o[i],s.h[i],s.l[i],s.c[i],s.v[i]].join(' ')).join('\n')).join('\n'));
+ for(let i=61;i<n;i+=nm==='MAGMA'?1:7){const p=E.rencanaDi(x,i);if(!p)continue;const s=p.arah.sisi?p.skenario.filter(k=>k.jenis!=='berbalik'):[];const w=g=>{const z=E.saring(x,i,g,p.arah.skor);return [z.mutu,z.atr,z.m7==null?'NaN':z.m7,z.adx==null?'NaN':z.adx,z.baru?1:0,z.liar?1:0,z.lari?1:0];};out.push([nm,i,p.arah.skor,...w(1),...w(-1),...s.flatMap(k=>{const t=i+1<n?E.terpicu(k,x.h1,i+1):null;return [k.jenis,k.sisi,k.entry,k.stop,k.batas,k.zona?k.zona.lo:'NaN',k.zona?k.zona.hi:'NaN',k.target.length,...k.target.map(z=>z.p),t&&!t.lari?t.entry:'NaN'];})].join(' '));}}
+fs.writeFileSync('/tmp/k_js.txt',out.join('\n'));console.log('titik dari JS:',out.length);

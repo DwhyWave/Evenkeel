@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="id" data-tema="gelap">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data: https://public.mocortech.com https://*.googleusercontent.com; connect-src https://evenkeel-2d50f-default-rtdb.asia-southeast1.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com wss://contract.mexc.com wss://fstream.binance.com wss://data-stream.binance.vision wss://ws.bitget.com wss://stream.bybit.com wss://ws.okx.com wss://fx-ws.gateio.ws wss://api.gateio.ws wss://api.hbdm.com wss://open-api-swap.bingx.com wss://api.hyperliquid.xyz">
+<meta name="theme-color" content="#000000">
+<title>Evenkeel</title>
+<script>(function () { // tema dan pembuka diputuskan sebelum gambar pertama, supaya layar tidak berkedip putih
+  var s = {}, d = document.documentElement, g = true; try { s = JSON.parse(localStorage.getItem('bp.setelan')) || {}; } catch (e) { }
+  try { g = s.tema === 'ikut' ? (window.Android && Android.hpGelap ? Android.hpGelap() : !matchMedia('(prefers-color-scheme: light)').matches) : s.tema !== 'terang'; } catch (e) { }
+  d.dataset.tema = g ? 'gelap' : 'terang'; if (/^#(buka=|masuk=|sinyal|pulih|setelan)/.test(location.hash)) d.dataset.cepat = 1; window.__awal = Date.now();
+})();</script>
+<style>/*FONT*/</style>
+<style>/*CSS*/</style>
+</head>
+<body>
+<div id="pembuka" aria-hidden="true"><div class="ombak"><div class="surut"><svg viewBox="0 0 1920 120" preserveAspectRatio="none"><path d="M0 60L20.0 52.2L40.0 45.0L60.0 38.8L80.0 34.0L100.0 31.0L120.0 30.0L140.0 31.0L160.0 34.0L180.0 38.8L200.0 45.0L220.0 52.2L240.0 60.0L260.0 67.8L280.0 75.0L300.0 81.2L320.0 86.0L340.0 89.0L360.0 90.0L380.0 89.0L400.0 86.0L420.0 81.2L440.0 75.0L460.0 67.8L480.0 60.0L500.0 52.2L520.0 45.0L540.0 38.8L560.0 34.0L580.0 31.0L600.0 30.0L620.0 31.0L640.0 34.0L660.0 38.8L680.0 45.0L700.0 52.2L720.0 60.0L740.0 67.8L760.0 75.0L780.0 81.2L800.0 86.0L820.0 89.0L840.0 90.0L860.0 89.0L880.0 86.0L900.0 81.2L920.0 75.0L940.0 67.8L960.0 60.0L980.0 52.2L1000.0 45.0L1020.0 38.8L1040.0 34.0L1060.0 31.0L1080.0 30.0L1100.0 31.0L1120.0 34.0L1140.0 38.8L1160.0 45.0L1180.0 52.2L1200.0 60.0L1220.0 67.8L1240.0 75.0L1260.0 81.2L1280.0 86.0L1300.0 89.0L1320.0 90.0L1340.0 89.0L1360.0 86.0L1380.0 81.2L1400.0 75.0L1420.0 67.8L1440.0 60.0L1460.0 52.2L1480.0 45.0L1500.0 38.8L1520.0 34.0L1540.0 31.0L1560.0 30.0L1580.0 31.0L1600.0 34.0L1620.0 38.8L1640.0 45.0L1660.0 52.2L1680.0 60.0L1700.0 67.8L1720.0 75.0L1740.0 81.2L1760.0 86.0L1780.0 89.0L1800.0 90.0L1820.0 89.0L1840.0 86.0L1860.0 81.2L1880.0 75.0L1900.0 67.8L1920.0 60.0" /></svg></div></div><img alt="" src="PEMBUKA"><b>Evenkeel</b><span data-teks="Tetap tegak di tengah ombak"></span></div>
+<script>requestAnimationFrame(function () { requestAnimationFrame(function () { try { Android.siap(); } catch (e) { } }); });</script>
+<main>
+  <section class="layar" id="L-pasar">
+    <div class="judul"><h1 data-teks="Pasar"></h1><div class="gugus kaca" data-lensa><button type="button" class="tombolCari" data-aksi="bukaCari" data-label="Cari pair"></button><button type="button" data-aksi="tema"></button><button type="button" data-aksi="setelan" data-label="Setelan"></button></div></div>
+    <div class="tabteks" id="tabPasar" role="tablist" data-label="Urutan daftar"></div>
+    <div class="ringkas" id="ringkas" aria-live="off"></div>
+    <div class="saring"><div class="seg" id="segPasar" role="radiogroup" data-label="Jenis pasar"><button type="button" role="radio" data-pasar="futures" data-teks="Futures"></button><button type="button" role="radio" data-pasar="spot" data-teks="Spot"></button></div><label class="pilih pilihBursa"><select id="bursaDaftar" data-label="Pilih bursa"></select><span id="ikBursaD"></span></label></div>
+    <div id="kategori" class="pita" role="radiogroup" data-label="Kategori" hidden></div>
+    <div class="kepalaTabel" aria-hidden="true"><span>#</span><span data-teks="Pair"></span><span data-teks="Harga"></span><span id="kolomAkhir"></span></div>
+    <div id="daftar" class="daftar"></div>
+    <div id="ujung"></div>
+  </section>
+
+  <section class="layar" id="L-analisa" hidden>
+    <div class="judul"><h1 data-teks="Analisa"></h1></div>
+    <div class="tabteks" id="tabAnalisa" role="tablist" data-label="Bagian analisa"></div>
+    <p id="inStatus" class="keadaan" style="padding:10px var(--tepi) 0"></p>
+    <div id="anIkhtisar"></div>
+    <div id="anIndikator" hidden>
+      <div class="alatIn"><label class="pilih"><span class="t2" data-teks="Interval"></span><select id="inTf" data-label="Interval"></select><i id="ikTf"></i></label><button type="button" id="inSaring" class="tbl kecilan" data-label="Saring koin"></button></div>
+      <div id="inKartu"></div>
+      <section><div class="judulbaris"><h3 id="inPetaJ"></h3></div><div class="peta"><canvas id="inPeta" role="img" data-label="Peta titik semua koin"></canvas><div id="inInfo" class="kaca" hidden></div></div><p id="inSumbu" class="sumbu"></p></section>
+    </div>
+  </section>
+
+  <section class="layar" id="L-whale" hidden>
+    <div class="judul"><h1 data-teks="Analisa"></h1><button type="button" class="bulat kaca" data-lensa data-aksi="saringWhale" data-label="Saring whale"></button></div>
+    <div class="tabteks" id="tabAnalisa2" role="tablist" data-label="Bagian analisa"></div>
+    <div class="barisS"><p id="whaleStatus" class="keadaan"></p><span id="whaleData" class="t3"></span></div>
+    <div class="kartu neraca" id="whaleRingkas"></div>
+    <div class="pita" id="tabWhale" role="tablist" data-label="Jenis order"></div>
+    <div id="whaleDaftar"></div>
+    <button type="button" id="whaleBaru" class="kaca" hidden></button>
+  </section>
+
+  <section class="layar" id="L-sinyal" hidden>
+    <div class="judul"><h1 data-teks="Sinyal"></h1><button type="button" class="bulat kaca" data-lensa data-aksi="aturPantau" data-label="Pengaturan pemantau"></button></div>
+    <div class="tabteks" id="tabSinyal" role="tablist" data-label="Jenis kabar"></div>
+    <div id="pantauKartu"></div>
+    <div id="sinyalIsi"></div>
+  </section>
+
+  <section class="layar" id="L-posisi" hidden>
+    <div class="judul"><h1 data-teks="Posisi"></h1><div class="gugus kaca" data-lensa><button type="button" data-aksi="jurnal" data-label="Jurnal trading"></button><button type="button" data-aksi="tambahPosisi" data-label="Tambah posisi"></button></div></div>
+    <div id="posisiSemua"></div>
+  </section>
+
+  <section class="layar" id="L-jurnal" hidden>
+    <div class="judul kiri"><button type="button" class="bulat kaca" data-lensa data-aksi="kembali" data-label="Kembali"></button><h1 data-teks="Jurnal"></h1></div>
+    <div id="jurnalIsi"></div>
+  </section>
+
+  <section class="layar" id="L-komunitas" hidden>
+    <div class="judul"><h1 data-teks="Komunitas"></h1><button type="button" id="kAkun" class="bulat kaca" data-lensa data-label="Akun"></button></div>
+    <div class="tabteks" id="tabKomunitas" role="tablist" data-label="Urutan postingan"></div>
+    <p id="kStatus" class="keadaan" style="padding:10px var(--tepi) 0"></p>
+    <div id="kDaftar"></div>
+    <button type="button" id="kTulis" class="utama" data-label="Postingan baru"></button>
+  </section>
+
+  <section class="layar" id="L-setelan" hidden>
+    <div class="judul kiri"><button type="button" class="bulat kaca" data-lensa data-aksi="kembali" data-label="Kembali"></button><h1 data-teks="Setelan"></h1></div>
+    <div id="setelanIsi"></div>
+  </section>
+
+  <section class="layar" id="L-cari" hidden>
+    <div class="judul"><h1 data-teks="Cari pair"></h1></div>
+    <form id="cari" autocomplete="off" novalidate>
+      <div class="kotakCari"><span id="ikCari"></span><label class="sr" for="pair" data-teks="Nama pair"></label><input id="pair" name="pair" type="text" inputmode="text" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="go" maxlength="40" placeholder="MAGMAUSDT.P"><button type="button" id="hapusCari" data-label="Kosongkan" hidden></button></div>
+      <div class="saring"><div class="seg" id="segCari" role="radiogroup" data-label="Jenis pasar"><button type="button" role="radio" data-pasar="futures" data-teks="Futures"></button><button type="button" role="radio" data-pasar="spot" data-teks="Spot"></button></div>
+        <label class="pilih"><span class="sr" data-teks="Bursa"></span><select id="bursa"></select><i id="ikBursa"></i></label></div>
+      <button class="tbl utama" type="submit"><span data-teks="Analisa"></span></button>
+    </form>
+    <div id="hasilCari"></div>
+  </section>
+
+  <section class="layar" id="L-pair" hidden>
+    <header id="kepalaPair">
+      <div class="bar3"><button type="button" class="bulat kaca" data-lensa data-aksi="kembali" data-label="Kembali"></button><div class="tengah"><span id="logoPair"></span><b id="namaPair"></b></div><div class="gugus kaca" data-lensa><button type="button" data-aksi="bukaCari" data-label="Cari pair lain"></button><button type="button" data-aksi="bagi" data-label="Bagikan ringkasan"></button></div></div>
+      <div class="tabteks" id="tabPair" role="tablist" data-label="Bagian analisa"></div>
+    </header>
+    <div id="proses" hidden role="status"></div>
+    <div id="galat" hidden role="alert"></div>
+    <div id="hasil" hidden>
+      <div class="panel" data-panel="ikhtisar">
+        <section id="kepala"><div class="k1"><span id="pasarPair"></span><span id="peringkat" class="chip" hidden></span></div>
+          <div class="k2"><output id="harga" class="harga"></output><button type="button" id="lonceng" class="bulat kaca" aria-pressed="false"></button><span id="ubah" class="pil"></span></div>
+          <div class="k3"><p id="keadaan" class="keadaan"></p><span id="katPair" class="t3"></span></div></section>
+        <section id="putusan" aria-live="polite"></section>
+        <section id="kotakGrafik">
+          <div class="alat"><div class="seg gulir" id="tf" role="radiogroup" data-label="Rentang candle"></div><button type="button" id="lapisTombol" class="ikon" data-label="Isi grafik"></button><button type="button" id="penuh" class="ikon" data-label="Layar penuh"></button></div>
+          <div class="bidang"><div id="ohlc" class="ohlc"></div><div id="grafik"></div><button type="button" id="kanan" class="kaca" hidden data-teks="Ke candle terbaru"></button></div>
+        </section>
+        <section id="posisiRingkas"></section>
+        <section id="statistik"></section>
+        <section id="bursaLain"></section>
+        <section id="lonjakan"></section>
+        <footer id="kaki"></footer>
+      </div>
+      <div class="panel" data-panel="rencana" hidden><section id="rencana"></section><section id="hitung"></section></div>
+      <div class="panel" data-panel="struktur" hidden><div id="struktur"></div></div>
+      <div class="panel" data-panel="aliran" hidden><section id="buku"></section><section id="cvd"></section></div>
+      <div class="panel" data-panel="indikator" hidden><section id="indikator"></section><section id="level"></section><section id="pasar"></section></div>
+      <div class="panel" data-panel="whale" hidden><section id="paus"></section></div>
+      <div class="panel" data-panel="posisi" hidden><section id="posisi"></section></div>
+      <div class="panel" data-panel="diskusi" hidden><div id="diskusi"></div></div>
+    </div>
+  </section>
+</main>
+
+<nav id="bawah" data-label="Menu utama"><div class="bilahTab kaca" data-lensa><i class="lensa"></i></div></nav>
+<div id="aksiPair" hidden><button type="button" class="tbl kaca" data-lensa data-panelKe="posisi"></button><button type="button" class="tbl utama" data-panelKe="rencana"></button></div>
+<div id="tirai" hidden></div>
+<div id="lembar" role="dialog" aria-modal="true" aria-labelledby="lembarJudul" hidden></div>
+<div id="kabar" role="status"></div>
+<script>/*JS*/</script>
+</body>
+</html>

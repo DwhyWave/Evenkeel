@@ -1,0 +1,1076 @@
+{
+"Pilih bursa": {
+"en": "Choose exchange"
+},
+"Interval": {
+"en": "Interval"
+},
+"Saring koin": {
+"en": "Filter coins"
+},
+"Peta titik semua koin": {
+"en": "Scatter map of all coins"
+},
+"Jurnal trading": {
+"en": "Trading journal"
+},
+"Jurnal": {
+"en": "Journal"
+},
+"Komunitas": {
+"en": "Community"
+},
+"Akun": {
+"en": "Account"
+},
+"Urutan postingan": {
+"en": "Post order"
+},
+"Postingan baru": {
+"en": "New post"
+},
+"tidak tersambung": {
+"en": "not connected"
+},
+"terlalu lambat": {
+"en": "too slow"
+},
+"menolak wilayah ini": {
+"en": "refuses this region"
+},
+"sedang membatasi": {
+"en": "is rate limiting"
+},
+"jawabannya tidak terbaca": {
+"en": "sent an unreadable answer"
+},
+"Internetmu mungkin mati, atau jaringan ini tidak bisa menjangkau bursa. Coba pindah dari Wi-Fi ke data seluler, atau sebaliknya.": {
+"en": "Your internet may be down, or this network cannot reach the exchanges. Try switching from Wi-Fi to mobile data, or the other way around."
+},
+"Harga lama, jam {j}": {
+"en": "Old prices, from {j}"
+},
+"Bursa belum bisa dijangkau dari jaringan ini. Jangan dipakai untuk entry.": {
+"en": "The exchanges cannot be reached from this network yet. Do not use these prices for an entry."
+},
+"Sedang mengambil harga baru.": {
+"en": "Loading fresh prices."
+},
+"{n} bursa": {
+"en": "{n} exchanges"
+},
+"tidak terjangkau": {
+"en": "unreachable"
+},
+"Struktur": {
+"en": "Structure"
+},
+"Aliran": {
+"en": "Flow"
+},
+"Diskusi": {
+"en": "Discussion"
+},
+"Profil volume": {
+"en": "Volume profile"
+},
+"Notifikasi {a}": {
+"en": "{a} notifications"
+},
+"Zona entry": {
+"en": "Entry zone"
+},
+"Kabar siap-siap begitu harga masuk zona long atau short yang lolos saringan, dari {n} pair teramai.": {
+"en": "An early alert as soon as price enters a long or short zone that passes the filter, from the {n} most traded pairs."
+},
+"Kabar kedua begitu candle 1 jam mengonfirmasinya.": {
+"en": "A second alert once the 1-hour candle confirms it."
+},
+"Lonjakan volume dan open interest di pair pilihanmu.": {
+"en": "Volume and open interest spikes on the pairs you chose."
+},
+"Alarm harga": {
+"en": "Price alert"
+},
+"{n} live": {
+"en": "{n} live"
+},
+"Dekat zona entry": {
+"en": "Near an entry zone"
+},
+"Ringkas": {
+"en": "Compact"
+},
+"di zona": {
+"en": "in the zone"
+},
+"Zona {z}, stop {s}. {m}": {
+"en": "Zone {z}, stop {s}. {m}"
+},
+"Belum entry. Tunggu candle 1 jam tutup keluar dari zona searah tren, notifikasinya menyusul.": {
+"en": "Not an entry yet. Wait for a 1-hour candle to close out of the zone with the trend; a notification will follow."
+},
+"Peringatan likuidasi, SL, TP, dan tren berbalik untuk posisi yang kamu catat, juga alarm harga.": {
+"en": "Warnings for liquidation, SL, TP, and trend reversals on the positions you logged, plus price alerts."
+},
+"Kabar siap-siap saat harga masuk zona yang lolos saringan": {
+"en": "An early alert when price enters a zone that passes the filter"
+},
+"Kartu posisi di notifikasi": {
+"en": "Position card in notifications"
+},
+"Untung rugi bergerak ikut harga, walau pemantau mati": {
+"en": "Profit and loss move with the price, even when the monitor is off"
+},
+"Sambungan langsung": {
+"en": "Live connection"
+},
+"Kabar masuk dalam hitungan detik": {
+"en": "Alerts arrive within seconds"
+},
+"Selalu": {
+"en": "Always"
+},
+"Hanya Wi-Fi": {
+"en": "Wi-Fi only"
+},
+"Tiap 5 menit": {
+"en": "Every 5 minutes"
+},
+"Sambungan langsung mengikuti pair pilihan, posisi, alarm, dan pair yang harganya sudah dekat zona. Pemakaiannya sekitar 20 MB per hari untuk tiap pair.": {
+"en": "The live connection follows your chosen pairs, positions, alerts, and pairs whose price is close to a zone. It uses about 20 MB per day for each pair."
+},
+"Semua yang lolos": {
+"en": "Everything that passes"
+},
+"Pemindaian 60 pair memakai sekitar 20 sampai 30 MB data per hari.": {
+"en": "Scanning 60 pairs uses about 20 to 30 MB of data per day."
+},
+"RSI jenuh jual": {
+"en": "RSI oversold"
+},
+"Tidak ada koin dengan RSI di bawah 30 sekarang.": {
+"en": "No coins have an RSI below 30 right now."
+},
+"RSI jenuh beli": {
+"en": "RSI overbought"
+},
+"Tidak ada koin dengan RSI di atas 70 sekarang.": {
+"en": "No coins have an RSI above 70 right now."
+},
+"Persilangan bullish": {
+"en": "Bullish crossover"
+},
+"Tidak ada persilangan bullish di dua candle terakhir.": {
+"en": "No bullish crossovers in the last two candles."
+},
+"Persilangan bearish": {
+"en": "Bearish crossover"
+},
+"Tidak ada persilangan bearish di dua candle terakhir.": {
+"en": "No bearish crossovers in the last two candles."
+},
+"sudah tutup": {
+"en": "closed"
+},
+"belum tutup": {
+"en": "not closed yet"
+},
+"Penjelasan": {
+"en": "Explanation"
+},
+"Kap pasar": {
+"en": "Market cap"
+},
+"Live, {n} koin": {
+"en": "Live, {n} coins"
+},
+"Mengambil candle, {a} dari {n} koin": {
+"en": "Loading candles, {a} of {n} coins"
+},
+"Peta RSI": {
+"en": "RSI map"
+},
+"Peta MACD": {
+"en": "MACD map"
+},
+"Kap pasar (USD)": {
+"en": "Market cap (USD)"
+},
+"Volume 24 jam (USDT)": {
+"en": "24h volume (USDT)"
+},
+"RSI membandingkan besar kenaikan dan penurunan di 14 candle terakhir. Di bawah 30 berarti penurunannya sudah jauh, di atas 70 berarti kenaikannya sudah jauh.": {
+"en": "RSI compares the size of rises and falls over the last 14 candles. Below 30 means the fall has gone far; above 70 means the rise has gone far."
+},
+"24 jam setelahnya, harga naik": {
+"en": "24 hours later, price was up"
+},
+"Setelah RSI turun ke bawah 30": {
+"en": "After RSI drops below 30"
+},
+"Setelah RSI naik ke atas 70": {
+"en": "After RSI rises above 70"
+},
+"Kapan saja": {
+"en": "At any time"
+},
+"Bedanya tipis. Jadi RSI bukan tanda beli atau jual, dan koin yang RSI-nya 90 masih bisa naik lagi. Pakai halaman ini untuk mencari koin yang geraknya ekstrem, lalu lihat rencananya sebelum masuk.": {
+"en": "The difference is small. So RSI is not a buy or sell sign, and a coin with an RSI of 90 can still go higher. Use this page to find coins with extreme moves, then check the plan before you enter."
+},
+"MACD mengukur jarak dua rata-rata harga. Persilangan terjadi saat garis MACD memotong garis sinyalnya. N-MACD adalah jarak kedua garis itu dibagi harga, supaya koin murah dan mahal bisa dibandingkan.": {
+"en": "MACD measures the distance between two price averages. A crossover happens when the MACD line crosses its signal line. N-MACD is the gap between those two lines divided by price, so cheap and expensive coins can be compared."
+},
+"Setelah persilangan bullish": {
+"en": "After a bullish crossover"
+},
+"Setelah persilangan bearish": {
+"en": "After a bearish crossover"
+},
+"Hasilnya hampir sama dengan melempar koin, jadi persilangan saja tidak cukup untuk masuk. Persilangan di candle yang belum tutup juga masih bisa batal.": {
+"en": "The result is close to a coin flip, so a crossover alone is not enough to enter. A crossover on a candle that has not closed can still disappear."
+},
+"Dihitung dari {k} koin futures, {n} candle 4 jam, 2020 sampai 2026.": {
+"en": "Calculated from {k} futures coins, {n} 4-hour candles, 2020 to 2026."
+},
+"Cara membaca RSI": {
+"en": "How to read RSI"
+},
+"Cara membaca MACD": {
+"en": "How to read MACD"
+},
+"Koin dengan volume terbesar": {
+"en": "Coins with the highest volume"
+},
+"Sangat takut": {
+"en": "Extreme fear"
+},
+"Takut": {
+"en": "Fear"
+},
+"Netral": {
+"en": "Neutral"
+},
+"Serakah": {
+"en": "Greed"
+},
+"Sangat serakah": {
+"en": "Extreme greed"
+},
+"Pasar naik kuat": {
+"en": "Market rising strongly"
+},
+"Pasar cenderung naik": {
+"en": "Market leaning up"
+},
+"Pasar belum punya arah": {
+"en": "Market has no direction yet"
+},
+"Pasar cenderung turun": {
+"en": "Market leaning down"
+},
+"Pasar turun kuat": {
+"en": "Market falling strongly"
+},
+"BTC {t}, dan {p}% koin naik hari ini.": {
+"en": "BTC {t}, and {p}% of coins are up today."
+},
+"BTC naik tapi kebanyakan koin tidak ikut, jadi long di altcoin tetap berisiko.": {
+"en": "BTC is up but most coins are not following, so longs on altcoins are still risky."
+},
+"Koin lain masih naik saat BTC turun. Biasanya tidak bertahan kalau BTC turun lebih jauh.": {
+"en": "Other coins are still rising while BTC falls. That usually does not last if BTC drops further."
+},
+"Short di pair mana pun melawan arus pasar.": {
+"en": "A short on any pair goes against the market."
+},
+"Long di pair mana pun melawan arus pasar.": {
+"en": "A long on any pair goes against the market."
+},
+"Di kondisi begini banyak tembusan palsu. Ukuran kecil atau menunggu lebih aman.": {
+"en": "Conditions like this bring many false breakouts. A small size, or waiting, is safer."
+},
+"Funding tinggi: posisi long terlalu ramai dan mudah tersapu.": {
+"en": "Funding is high: longs are too crowded and easily flushed out."
+},
+"Funding negatif: posisi short terlalu ramai, lonjakan naik mendadak lebih mungkin.": {
+"en": "Funding is negative: shorts are too crowded, so a sudden spike up is more likely."
+},
+"Support": {
+"en": "Support"
+},
+"Resistance": {
+"en": "Resistance"
+},
+"Takut dan serakah": {
+"en": "Fear and greed"
+},
+"kemarin {n}": {
+"en": "yesterday {n}"
+},
+"Koin naik": {
+"en": "Coins up"
+},
+"Kebanyakan turun": {
+"en": "Mostly down"
+},
+"Cenderung turun": {
+"en": "Leaning down"
+},
+"Berimbang": {
+"en": "Balanced"
+},
+"Cenderung naik": {
+"en": "Leaning up"
+},
+"Kebanyakan naik": {
+"en": "Mostly up"
+},
+"{a} dari {n} koin": {
+"en": "{a} of {n} coins"
+},
+"Dominasi BTC": {
+"en": "BTC dominance"
+},
+"Dominasi ETH": {
+"en": "ETH dominance"
+},
+"Funding tengah": {
+"en": "Median funding"
+},
+"Kekuatan sektor": {
+"en": "Sector strength"
+},
+"Lihat semua": {
+"en": "See all"
+},
+"Gerak 24 jam koin yang tengah di tiap sektor. Ketuk untuk melihat koinnya.": {
+"en": "The 24-hour move of the median coin in each sector. Tap to see its coins."
+},
+"Funding paling miring": {
+"en": "Most lopsided funding"
+},
+"Long bayar": {
+"en": "Longs pay"
+},
+"long terlalu ramai": {
+"en": "longs too crowded"
+},
+"Short bayar": {
+"en": "Shorts pay"
+},
+"short terlalu ramai": {
+"en": "shorts too crowded"
+},
+"Tidak ada": {
+"en": "None"
+},
+"Funding dibayar tiap beberapa jam oleh sisi yang ramai ke sisi yang sepi. Makin miring, makin mahal menahan posisi searah kerumunan.": {
+"en": "Funding is paid every few hours by the crowded side to the quiet side. The more lopsided it is, the more it costs to hold a position with the crowd."
+},
+"30 hari": {
+"en": "30 days"
+},
+"Struktur di rentang besar belum terbentuk. Tunggu harga menembus puncak atau dasar terakhir.": {
+"en": "The higher-timeframe structure has not formed yet. Wait for price to break the last high or low."
+},
+"Struktur 1 jam dan 4 jam sama-sama naik. Long searah struktur, short melawannya.": {
+"en": "The 1-hour and 4-hour structures are both up. Longs go with the structure, shorts go against it."
+},
+"Struktur 1 jam dan 4 jam sama-sama turun. Short searah struktur, long melawannya.": {
+"en": "The 1-hour and 4-hour structures are both down. Shorts go with the structure, longs go against it."
+},
+"Struktur 4 jam masih naik tetapi 1 jam sedang turun: ini koreksi, belum tentu berbalik.": {
+"en": "The 4-hour structure is still up but the 1-hour is falling: this is a pullback, not necessarily a reversal."
+},
+"Struktur 4 jam masih turun tetapi 1 jam sedang naik: ini pantulan, belum tentu berbalik.": {
+"en": "The 4-hour structure is still down but the 1-hour is rising: this is a bounce, not necessarily a reversal."
+},
+"Belum jelas": {
+"en": "Not clear yet"
+},
+"BOS naik di {p}, {w} lalu": {
+"en": "BOS up at {p}, {w} ago"
+},
+"BOS turun di {p}, {w} lalu": {
+"en": "BOS down at {p}, {w} ago"
+},
+"CHoCH naik di {p}, {w} lalu": {
+"en": "CHoCH up at {p}, {w} ago"
+},
+"CHoCH turun di {p}, {w} lalu": {
+"en": "CHoCH down at {p}, {w} ago"
+},
+"Berbalik kalau tutup di bawah {p}.": {
+"en": "Reverses on a close below {p}."
+},
+"Berbalik kalau tutup di atas {p}.": {
+"en": "Reverses on a close above {p}."
+},
+"Struktur pasar": {
+"en": "Market structure"
+},
+"Tembusan saja bukan tanda masuk: di uji {k} koin, 24 jam setelah BOS 1 jam harga lanjut searah hanya di {p}% kejadian.": {
+"en": "A break alone is not an entry sign: in a test of {k} coins, 24 hours after a 1-hour BOS price had continued the same way only {p}% of the time."
+},
+"Rentang profil": {
+"en": "Profile range"
+},
+"Kini": {
+"en": "Now"
+},
+"Harga di atas area nilai, jadi lebih mahal dari tempat 70% transaksi terjadi. Banyak trader memakai {a} dan {b} sebagai support.": {
+"en": "Price is above the value area, so it is more expensive than where 70% of trading took place. Many traders use {a} and {b} as support."
+},
+"Harga di bawah area nilai, jadi lebih murah dari tempat 70% transaksi terjadi. Banyak trader memakai {a} dan {b} sebagai resistance.": {
+"en": "Price is below the value area, so it is cheaper than where 70% of trading took place. Many traders use {a} and {b} as resistance."
+},
+"Harga di dalam area nilai, tempat 70% transaksi terjadi. Batasnya {a} dan {b}.": {
+"en": "Price is inside the value area, where 70% of trading took place. Its edges are {a} and {b}."
+},
+"Di uji {k} koin, harga yang jaraknya lebih dari 2% dari POC kembali ke sana dalam 3 hari di {p}% kejadian.": {
+"en": "In a test of {k} coins, price more than 2% away from the POC returned to it within 3 days {p}% of the time."
+},
+"{a} bergerak sendiri. Arah BTC tidak banyak membantu membaca pair ini.": {
+"en": "{a} moves on its own. BTC's direction does not help much in reading this pair."
+},
+"Kalau BTC turun 1%, {a} biasanya turun sekitar {b}%. Lihat BTC dulu sebelum masuk.": {
+"en": "When BTC falls 1%, {a} usually falls about {b}%. Check BTC before you enter."
+},
+"{a} cenderung bergerak berlawanan dengan BTC minggu ini.": {
+"en": "{a} has tended to move opposite to BTC this week."
+},
+"Hubungan dengan BTC": {
+"en": "Relationship with BTC"
+},
+"Korelasi 7 hari": {
+"en": "7-day correlation"
+},
+"Besar ayunan": {
+"en": "Swing size"
+},
+"per candle 1 jam": {
+"en": "per 1-hour candle"
+},
+"Lebih liar dari {p}% waktu dalam {n} hari terakhir. Stop harus lebih lebar, jadi ukuran posisinya harus lebih kecil.": {
+"en": "Wilder than {p}% of the last {n} days. Stops need to be wider, so the position size needs to be smaller."
+},
+"Lebih tenang dari {p}% waktu dalam {n} hari terakhir. Ayunan yang menyempit sering diikuti gerakan besar, arahnya belum tentu.": {
+"en": "Calmer than {p}% of the last {n} days. Narrowing swings are often followed by a big move, in either direction."
+},
+"Ayunannya wajar dibanding {n} hari terakhir.": {
+"en": "Its swings are normal compared with the last {n} days."
+},
+"Belum bisa dihitung": {
+"en": "Cannot be calculated yet"
+},
+"Puncak dan dasar yang makin tinggi: struktur naik.": {
+"en": "Rising highs and lows: an up structure."
+},
+"Puncak dan dasar yang makin rendah: struktur turun.": {
+"en": "Falling highs and lows: a down structure."
+},
+"Harga menutup candle melewati puncak atau dasar terakhir searah tren. Tren berlanjut.": {
+"en": "A candle closes past the last high or low in the direction of the trend. The trend continues."
+},
+"Tembusan pertama yang melawan tren. Tanda awal berbalik, sering juga gagal.": {
+"en": "The first break against the trend. An early sign of a reversal, and one that often fails."
+},
+"Di uji {k} koin, 24 jam setelah BOS harga bergerak searah di {a}% kejadian, dan setelah CHoCH di {b}%. Gunanya bukan untuk masuk, tetapi untuk tahu di harga mana analisamu terbukti salah.": {
+"en": "In a test of {k} coins, 24 hours after a BOS price had moved the same way {a}% of the time, and after a CHoCH {b}%. Its use is not to enter, but to know at which price your analysis is proven wrong."
+},
+"Cara membaca struktur": {
+"en": "How to read structure"
+},
+"4 hari": {
+"en": "4 days"
+},
+"16 hari": {
+"en": "16 days"
+},
+"Order book": {
+"en": "Order book"
+},
+"Order book {b} belum bisa dibuka. Dicoba lagi otomatis.": {
+"en": "The {b} order book cannot be opened yet. It retries automatically."
+},
+"Antrean beli": {
+"en": "Bids"
+},
+"Antrean jual": {
+"en": "Asks"
+},
+"USDT yang mengantre dalam jarak {p} dari harga.": {
+"en": "USDT waiting within {p} of the price."
+},
+"Dua sisi seimbang.": {
+"en": "Both sides are balanced."
+},
+"Antrean beli {n}x lebih tebal.": {
+"en": "Bids are {n}x thicker."
+},
+"Antrean jual {n}x lebih tebal.": {
+"en": "Asks are {n}x thicker."
+},
+"{n}x lebih tebal dari sekitarnya": {
+"en": "{n}x thicker than its surroundings"
+},
+"Selisih harga beli dan jual terbaik": {
+"en": "Gap between the best buy and sell prices"
+},
+"Tembok jual": {
+"en": "Sell wall"
+},
+"Tembok beli": {
+"en": "Buy wall"
+},
+"Order market {a} USDT": {
+"en": "{a} USDT market order"
+},
+"Harga yang kamu dapat dibanding harga tengah": {
+"en": "The price you get compared with the mid price"
+},
+"tidak cukup": {
+"en": "not enough"
+},
+"beli {p}": {
+"en": "buy {p}"
+},
+"jual {p}": {
+"en": "sell {p}"
+},
+"Tembok bisa ditarik kapan saja, jadi jangan dijadikan satu-satunya alasan masuk.": {
+"en": "Walls can be pulled at any time, so do not make them your only reason to enter."
+},
+"Beli dan jual agresif": {
+"en": "Aggressive buying and selling"
+},
+"Order market saja: siapa yang rela mengejar harga.": {
+"en": "Market orders only: who is willing to chase the price."
+},
+"Dibeli": {
+"en": "Bought"
+},
+"Dijual": {
+"en": "Sold"
+},
+"Live dari {n} bursa, {m} menit sejak tab ini dibuka.": {
+"en": "Live from {n} exchanges, {m} minutes since this tab was opened."
+},
+"Rentang": {
+"en": "Range"
+},
+"Riwayatnya hanya tersedia untuk koin yang ada di Binance. Hitungan live di atas tetap berjalan.": {
+"en": "History is only available for coins listed on Binance. The live count above keeps running."
+},
+"Riwayat dari Binance belum terambil. Dicoba lagi otomatis.": {
+"en": "The history from Binance has not loaded yet. It retries automatically."
+},
+"Harga membuat puncak baru, tapi pembeli agresif tidak ikut bertambah. Kenaikannya mulai kehabisan pendorong.": {
+"en": "Price made a new high, but aggressive buyers did not increase with it. The rise is running out of fuel."
+},
+"Harga membuat dasar baru, tapi penjual agresif tidak ikut bertambah. Tekanan jualnya mulai berkurang.": {
+"en": "Price made a new low, but aggressive sellers did not increase with it. Selling pressure is easing."
+},
+"Kenaikan didorong pembeli agresif.": {
+"en": "The rise is driven by aggressive buyers."
+},
+"Harga naik walau penjual agresif lebih banyak: ada pembeli besar yang menampung lewat antrean.": {
+"en": "Price is rising although aggressive sellers outnumber buyers: large buyers are absorbing through the order book."
+},
+"Harga turun walau pembeli agresif lebih banyak: ada penjual besar yang menahan lewat antrean.": {
+"en": "Price is falling although aggressive buyers outnumber sellers: large sellers are holding it down through the order book."
+},
+"Penurunan didorong penjual agresif.": {
+"en": "The fall is driven by aggressive sellers."
+},
+"sekarang": {
+"en": "now"
+},
+"CVD adalah jumlah pembelian agresif dikurangi penjualan agresif, dari {b}.": {
+"en": "CVD is aggressive buying minus aggressive selling, from {b}."
+},
+"{p} lagi": {
+"en": "{p} to go"
+},
+"naik sampai {h}": {
+"en": "rises to {h}"
+},
+"turun sampai {h}": {
+"en": "falls to {h}"
+},
+"Sudah berbunyi {j}": {
+"en": "Went off {j}"
+},
+"Menunggu": {
+"en": "Waiting"
+},
+"Hapus alarm": {
+"en": "Delete alert"
+},
+"Zona long": {
+"en": "Long zone"
+},
+"Zona short": {
+"en": "Short zone"
+},
+"Batas tembus": {
+"en": "Breakout level"
+},
+"Zona, sinyal entry, dan whale di pair ini": {
+"en": "Zones, entry signals, and whales on this pair"
+},
+"Kabari kalau harga menyentuh": {
+"en": "Alert me when price touches"
+},
+"Pasang alarm": {
+"en": "Set alert"
+},
+"Berbunyi sekali, walau aplikasi ditutup, selama pemantau menyala.": {
+"en": "Goes off once, even with the app closed, as long as the monitor is on."
+},
+"Harganya memakai futures Binance, atau MEXC kalau tidak ada di Binance.": {
+"en": "Uses the Binance futures price, or MEXC when the pair is not on Binance."
+},
+"Alarm harga hanya untuk pair yang ada di futures Binance atau MEXC.": {
+"en": "Price alerts only work for pairs on Binance or MEXC futures."
+},
+"Harga ini sama dengan harga sekarang.": {
+"en": "This is the same as the current price."
+},
+"Terlalu jauh dari harga sekarang. Cek komanya.": {
+"en": "Too far from the current price. Check the decimal point."
+},
+"Paling banyak {n} alarm. Hapus satu dulu.": {
+"en": "At most {n} alerts. Delete one first."
+},
+"Alarm dipasang di {h}": {
+"en": "Alert set at {h}"
+},
+"Sinyal aplikasi": {
+"en": "App signal"
+},
+"Analisa sendiri": {
+"en": "My own analysis"
+},
+"Ikut orang lain": {
+"en": "Followed someone"
+},
+"Takut ketinggalan": {
+"en": "Fear of missing out"
+},
+"Membalas rugi": {
+"en": "Revenge trade"
+},
+"Baru {n} posisi. Kesimpulannya mulai berarti setelah sekitar 20 posisi.": {
+"en": "Only {n} positions so far. Conclusions start to mean something after about 20."
+},
+"Kamu benar di {p}% posisi, tapi sekali rugi rata-ratanya {x}x sekali untung. Yang harus diperbaiki ukuran ruginya: pasang SL dan jangan digeser menjauh.": {
+"en": "You are right on {p}% of positions, but an average loss is {x}x an average win. What needs fixing is the size of the losses: set an SL and do not move it further away."
+},
+"Untung rata-ratamu sudah lebih besar dari ruginya, tapi hanya {p}% posisi yang untung. Dengan rasio ini kamu butuh minimal {q}%. Kurangi jumlah entry, ambil yang lolos saringan saja.": {
+"en": "Your average win is already larger than your average loss, but only {p}% of positions win. At this ratio you need at least {q}%. Take fewer entries, only the ones that pass the filter."
+},
+"Hanya {p}% posisi yang untung dan ruginya rata-rata lebih besar. Berhenti dulu, lalu coba lagi dengan ukuran paling kecil.": {
+"en": "Only {p}% of positions win, and the average loss is larger. Stop for a while, then try again with the smallest size."
+},
+"Totalnya untung karena satu posisi ({a}). Tanpa itu hasilnya rugi, jadi belum bisa disebut konsisten.": {
+"en": "The total is positive because of one position ({a}). Without it the result is a loss, so this is not consistent yet."
+},
+"Totalnya untung, dengan {p}% posisi yang untung. Pertahankan ukuran risikonya, jangan dinaikkan karena sedang menang.": {
+"en": "The total is positive, with {p}% winning positions. Keep your risk size the same; do not raise it because you are winning."
+},
+"Hasil kumulatif": {
+"en": "Cumulative result"
+},
+"{n} posisi, {p}% untung": {
+"en": "{n} positions, {p}% winners"
+},
+"Belum ada catatan": {
+"en": "No records yet"
+},
+"Setiap posisi yang kamu tutup dan catat hasilnya masuk ke sini. Dari situ kelihatan di mana uangnya bocor.": {
+"en": "Every position you close and log appears here. It shows where your money is leaking."
+},
+"Hasil {n} posisi": {
+"en": "Result of {n} positions"
+},
+"Posisi untung": {
+"en": "Winning positions"
+},
+"Rata untung": {
+"en": "Average win"
+},
+"Rata rugi": {
+"en": "Average loss"
+},
+"Untung : rugi": {
+"en": "Win : loss"
+},
+"Profit factor": {
+"en": "Profit factor"
+},
+"Rugi beruntun": {
+"en": "Losing streak"
+},
+"Dengan untung : rugi {a}, kamu impas kalau minimal {b}% posisi untung.": {
+"en": "With a win : loss of {a}, you break even when at least {b}% of positions win."
+},
+"Menurut alasan masuk": {
+"en": "By reason for entry"
+},
+"Menurut arah": {
+"en": "By direction"
+},
+"Semua catatan": {
+"en": "All records"
+},
+"Bagikan sebagai CSV": {
+"en": "Share as CSV"
+},
+"Kenapa kamu masuk?": {
+"en": "Why did you enter?"
+},
+"Hasil": {
+"en": "Result"
+},
+"Harga saat dicatat": {
+"en": "Price when logged"
+},
+"Hapus catatan": {
+"en": "Delete record"
+},
+"Jurnal disalin": {
+"en": "Journal copied"
+},
+"Suka": {
+"en": "Like"
+},
+"Bakal naik": {
+"en": "Going up"
+},
+"Panas": {
+"en": "Hot"
+},
+"Lucu": {
+"en": "Funny"
+},
+"Bakal turun": {
+"en": "Going down"
+},
+"Tidak ada sambungan. Coba lagi.": {
+"en": "No connection. Try again."
+},
+"Sesi masuk berakhir. Masuk lagi.": {
+"en": "Your session ended. Sign in again."
+},
+"Ditolak server. Tunggu beberapa detik, lalu coba lagi.": {
+"en": "The server refused. Wait a few seconds, then try again."
+},
+"Gagal: {e}": {
+"en": "Failed: {e}"
+},
+"Masuk dibuka di browser, di halaman Google yang resmi. Nama, foto, dan emailmu tersimpan di data login Evenkeel. Email tidak ditampilkan ke pengguna lain.": {
+"en": "Sign-in opens in your browser, on the official Google page. Your name, photo, and email are stored in Evenkeel's sign-in data. Your email is never shown to other users."
+},
+"Evenkeel tidak pernah meminta API key bursa, seed phrase, atau password dompet.": {
+"en": "Evenkeel never asks for an exchange API key, a seed phrase, or a wallet password."
+},
+"Masuk dengan Google": {
+"en": "Sign in with Google"
+},
+"Masuk ke Komunitas": {
+"en": "Sign in to the Community"
+},
+"Permintaan masuk sudah kedaluwarsa. Coba lagi.": {
+"en": "The sign-in request expired. Try again."
+},
+"Gagal masuk. Coba lagi.": {
+"en": "Sign-in failed. Try again."
+},
+"Masuk sebagai {n}": {
+"en": "Signed in as {n}"
+},
+"Nama panggilan": {
+"en": "Nickname"
+},
+"3 sampai 20 huruf, angka, titik, atau garis bawah. Nama ini yang dilihat orang lain, bukan nama Google-mu.": {
+"en": "3 to 20 letters, numbers, dots, or underscores. This is the name others see, not your Google name."
+},
+"Tampilkan foto Google": {
+"en": "Show Google photo"
+},
+"Ubah profil": {
+"en": "Edit profile"
+},
+"Pilih nama panggilan": {
+"en": "Choose a nickname"
+},
+"Pakai 3 sampai 20 huruf, angka, titik, atau garis bawah, diawali huruf atau angka.": {
+"en": "Use 3 to 20 letters, numbers, dots, or underscores, starting with a letter or number."
+},
+"Nama itu tidak boleh dipakai.": {
+"en": "That name is not allowed."
+},
+"Nama itu sudah dipakai orang lain.": {
+"en": "That name is already taken."
+},
+"Profil disimpan": {
+"en": "Profile saved"
+},
+"Profil, nama, semua postingan, dan daftar ikutmu dihapus permanen. Balasanmu di postingan orang lain tetap ada tanpa nama. Posisi dan pengaturan di HP ini tidak ikut terhapus.": {
+"en": "Your profile, name, all posts, and the list of people you follow are permanently deleted. Your replies on other people's posts stay, without a name. Positions and settings on this phone are not deleted."
+},
+"Hapus akun komunitas": {
+"en": "Delete community account"
+},
+"Hapus akun?": {
+"en": "Delete account?"
+},
+"Akun komunitas dihapus": {
+"en": "Community account deleted"
+},
+"Isinya sudah dihapus. Untuk menghapus akunnya, keluar, masuk lagi, lalu ulangi.": {
+"en": "Its content is deleted. To delete the account itself, sign out, sign in again, then repeat this."
+},
+"Lihat profilku": {
+"en": "View my profile"
+},
+"Ubah nama dan foto": {
+"en": "Edit name and photo"
+},
+"Orang yang diblokir ({n})": {
+"en": "Blocked people ({n})"
+},
+"Sudah keluar": {
+"en": "Signed out"
+},
+"Buka blokir": {
+"en": "Unblock"
+},
+"Orang yang diblokir": {
+"en": "Blocked people"
+},
+"Akun dihapus": {
+"en": "Deleted account"
+},
+"Pilihan lain": {
+"en": "More options"
+},
+"Disembunyikan dari orang lain karena {n} laporan.": {
+"en": "Hidden from others because of {n} reports."
+},
+"Hati-hati penipuan. Jangan buka tautan atau kirim koin ke orang yang kamu kenal dari sini.": {
+"en": "Watch out for scams. Do not open links from, or send coins to, people you meet here."
+},
+"Reaksi, {n}": {
+"en": "Reactions, {n}"
+},
+"Balasan, {n}": {
+"en": "Replies, {n}"
+},
+"Menyambung lagi": {
+"en": "Reconnecting"
+},
+"Masuk dulu": {
+"en": "Sign in first"
+},
+"Postingan orang yang kamu ikuti tampil di sini.": {
+"en": "Posts from people you follow appear here."
+},
+"Komunitas belum bisa dimuat": {
+"en": "The community could not be loaded"
+},
+"Cek internetmu. Aplikasi mencoba lagi sendiri.": {
+"en": "Check your internet. The app retries on its own."
+},
+"Belum ada postingan": {
+"en": "No posts yet"
+},
+"Ikuti orang dari profilnya, dengan mengetuk namanya.": {
+"en": "Follow people from their profile by tapping their name."
+},
+"Jadilah yang pertama": {
+"en": "Be the first"
+},
+"Tulis pendapatmu tentang pasar atau satu koin.": {
+"en": "Share what you think about the market or a coin."
+},
+"Apa pendapatmu? Tulis $BTC untuk menandai koin.": {
+"en": "What do you think? Type $BTC to tag a coin."
+},
+"Isi postingan": {
+"en": "Post text"
+},
+"Arah": {
+"en": "Direction"
+},
+"Koin (boleh kosong)": {
+"en": "Coin (optional)"
+},
+"Posting": {
+"en": "Post"
+},
+"Semua orang bisa membacanya. Jangan tulis data pribadi.": {
+"en": "Everyone can read this. Do not share personal details."
+},
+"Nama koin tidak dikenali": {
+"en": "Coin name not recognised"
+},
+"Terkirim": {
+"en": "Sent"
+},
+"Tulis balasan": {
+"en": "Write a reply"
+},
+"Kirim balasan": {
+"en": "Send reply"
+},
+"Postingan ini sudah dihapus": {
+"en": "This post was deleted"
+},
+"Hapus balasan": {
+"en": "Delete reply"
+},
+"Belum ada balasan.": {
+"en": "No replies yet."
+},
+"Diblokir. Postingannya tidak tampil lagi.": {
+"en": "Blocked. Their posts no longer appear."
+},
+"Blokir dibuka": {
+"en": "Unblocked"
+},
+"Postingan dan semua balasannya dihapus permanen.": {
+"en": "The post and all its replies are permanently deleted."
+},
+"Hapus postingan": {
+"en": "Delete post"
+},
+"Hapus postingan?": {
+"en": "Delete post?"
+},
+"Postingan dihapus": {
+"en": "Post deleted"
+},
+"Penipuan": {
+"en": "Scam"
+},
+"Spam atau iklan": {
+"en": "Spam or advertising"
+},
+"Hinaan atau ancaman": {
+"en": "Insults or threats"
+},
+"Lainnya": {
+"en": "Something else"
+},
+"Setelah {n} laporan, postingan disembunyikan dari semua orang.": {
+"en": "After {n} reports, a post is hidden from everyone."
+},
+"Kenapa dilaporkan?": {
+"en": "Why are you reporting this?"
+},
+"Terima kasih, laporanmu diterima": {
+"en": "Thank you, your report was received"
+},
+"Kamu sudah melaporkan postingan ini": {
+"en": "You already reported this post"
+},
+"Laporkan": {
+"en": "Report"
+},
+"Blokir orang ini": {
+"en": "Block this person"
+},
+"Larang orang ini memposting": {
+"en": "Ban this person from posting"
+},
+"Pilihan": {
+"en": "Options"
+},
+"Orang ini tidak bisa memposting lagi": {
+"en": "This person can no longer post"
+},
+"Profil": {
+"en": "Profile"
+},
+"Berhenti mengikuti": {
+"en": "Unfollow"
+},
+"Ikuti": {
+"en": "Follow"
+},
+"{n} pengikut": {
+"en": "{n} followers"
+},
+"Diskusi {a}": {
+"en": "{a} discussion"
+},
+"Tulis": {
+"en": "Write"
+},
+"Belum ada yang membahas {a}": {
+"en": "No one has discussed {a} yet"
+},
+"Trending": {
+"en": "Trending"
+},
+"Mengikuti": {
+"en": "Following"
+},
+"Harga {a}, entry {b}": {
+"en": "Price {a}, entry {b}"
+},
+"Harga terakhir pukul {j}": {
+"en": "Last price at {j}"
+},
+"tersentuh": {
+"en": "touched"
+},
+"{n} {h}, tersentuh": {
+"en": "{n} {h}, touched"
+},
+"{n} {h}, {x} lagi": {
+"en": "{n} {h}, {x} to go"
+},
+"(perkiraan)": {
+"en": "(estimate)"
+},
+"Kartu posisi mengikuti harga": {
+"en": "Position cards follow the price"
+},
+"Harga masuk zona long atau short yang lolos saringan": {
+"en": "Price enters a long or short zone that passes the filter"
+},
+"Harga menyentuh angka yang kamu pasang": {
+"en": "Price touches a level you set"
+},
+"Kartu posisi": {
+"en": "Position card"
+},
+"Untung rugi dan jarak stop, ikut harga": {
+"en": "Profit and loss and distance to the stop, following the price"
+},
+"Posisi {p}": {
+"en": "{p} position"
+},
+"Buka": {
+"en": "Open"
+},
+"Sembunyikan": {
+"en": "Hide"
+},
+"{p} naik sampai {h}": {
+"en": "{p} rose to {h}"
+},
+"{p} turun sampai {h}": {
+"en": "{p} fell to {h}"
+},
+"Alarm harga yang kamu pasang tersentuh pukul {j}.": {
+"en": "The price alert you set was touched at {j}."
+},
+"Sudah ada {n} sinyal lain yang masih jalan. Lewati yang ini kalau kamu sudah ikut semuanya: mengikuti semua sinyal sekaligus membuat rugi beruntun jauh lebih dalam.": {
+"en": "{n} other signals are already running. Skip this one if you are already in all of them: following every signal at once makes losing streaks much deeper."
+}
+}

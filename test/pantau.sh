@@ -1,0 +1,2 @@
+set -e; cd "$(dirname "$0")/.."; J=/usr/share/java/json-android.jar; [ -f /tmp/p_BTC.txt ] || node test/datapantau.js; rm -rf /tmp/pj; mkdir -p /tmp/pj
+javac -nowarn -Xlint:-options -encoding UTF-8 -source 8 -target 8 -cp $J -d /tmp/pj android/java/id/bedahpair/app/{Mesin,Bahasa,Pantau,Sumber}.java test/UjiPantau.java 2>&1 | grep -E -A3 "error" || true; java -cp /tmp/pj:$J id.bedahpair.app.UjiPantau 2>&1 | grep -v "^Picked"

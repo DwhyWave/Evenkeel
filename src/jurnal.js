@@ -1,0 +1,46 @@
+/* Evenkeel: jurnal trading. Semua posisi yang ditutup, dihitung jadi angka yang menunjukkan di mana uangnya bocor. */
+(function (root) {
+  'use strict';
+  var BP = root.BP, S = BP.S, $ = BP.$, F = root.BPFmt, T = root.T, IK = root.BPIkon, N = root.BPNarasi, esc = BP.esc;
+  var ALASAN = [['sinyal', T('Sinyal aplikasi')], ['analisa', T('Analisa sendiri')], ['ikut', T('Ikut orang lain')], ['fomo', T('Takut ketinggalan')], ['balas', T('Membalas rugi')]];
+  function data() { return BP.baca('jurnal', []).slice().sort(function (a, b) { return a.t - b.t; }); }
+  function hitung(a) {
+    var r = { n: a.length, tot: 0, m: 0, k: 0, um: 0, uk: 0, baik: null, buruk: null, runtun: 0, turun: 0 }, b = 0, s = 0, pk = 0;
+    a.forEach(function (j) { r.tot += j.pnl; if (j.pnl > 0) { r.m++; r.um += j.pnl; b = 0; } else { r.k++; r.uk -= j.pnl; b++; } r.runtun = Math.max(r.runtun, b); if (!r.baik || j.pnl > r.baik.pnl) r.baik = j; if (!r.buruk || j.pnl < r.buruk.pnl) r.buruk = j; s += j.pnl; pk = Math.max(pk, s); r.turun = Math.max(r.turun, pk - s); });
+    r.wr = r.n ? r.m / r.n : 0; r.rm = r.m ? r.um / r.m : 0; r.rk = r.k ? r.uk / r.k : 0; r.pf = r.uk ? r.um / r.uk : null; r.rasio = r.rk && r.rm ? r.rm / r.rk : null; r.impas = r.rasio ? 1 / (1 + r.rasio) : null; return r;
+  }
+  function pesan(r) { // satu kesimpulan yang bisa langsung dikerjakan
+    if (r.n < 5) return T('Baru {n} posisi. Kesimpulannya mulai berarti setelah sekitar 20 posisi.', { n: r.n }); var p = Math.round(r.wr * 100);
+    if (r.tot < 0 && r.rasio && r.rasio < 1 && r.wr >= 0.45) return T('Kamu benar di {p}% posisi, tapi sekali rugi rata-ratanya {x}x sekali untung. Yang harus diperbaiki ukuran ruginya: pasang SL dan jangan digeser menjauh.', { p: p, x: (1 / r.rasio).toFixed(1) });
+    if (r.tot < 0 && r.rasio && r.rasio >= 1) return T('Untung rata-ratamu sudah lebih besar dari ruginya, tapi hanya {p}% posisi yang untung. Dengan rasio ini kamu butuh minimal {q}%. Kurangi jumlah entry, ambil yang lolos saringan saja.', { p: p, q: Math.ceil(r.impas * 100) });
+    if (r.tot < 0) return T('Hanya {p}% posisi yang untung dan ruginya rata-rata lebih besar. Berhenti dulu, lalu coba lagi dengan ukuran paling kecil.', { p: p });
+    if (r.baik && r.tot > 0 && r.baik.pnl > r.tot) return T('Totalnya untung karena satu posisi ({a}). Tanpa itu hasilnya rugi, jadi belum bisa disebut konsisten.', { a: esc(r.baik.pair) }); return T('Totalnya untung, dengan {p}% posisi yang untung. Pertahankan ukuran risikonya, jangan dinaikkan karena sedang menang.', { p: p });
+  }
+  function kurva(a) {
+    var k = [0], s = 0; a.forEach(function (j) { s += j.pnl; k.push(s); }); if (k.length < 3) return ''; var lo = Math.min.apply(0, k), hi = Math.max.apply(0, k), j = hi - lo || 1, W = 320, H = 120, y = function (v) { return 6 + (hi - v) / j * (H - 12); }, d = k.map(function (v, i) { return (i ? 'L' : 'M') + (i / (k.length - 1) * W).toFixed(1) + ' ' + y(v).toFixed(1); }).join(''), w = s >= 0 ? 'cNaik' : 'cTurun';
+    return '<svg class="kurva" viewBox="0 0 320 120" preserveAspectRatio="none" role="img" aria-label="' + T('Hasil kumulatif') + ' ' + F.uangTanda(s) + '"><path d="M0 ' + y(0).toFixed(1) + 'H320" style="stroke:var(--garis2)" stroke-dasharray="4 4"/><path d="' + d + 'L320 ' + y(0).toFixed(1) + 'L0 ' + y(0).toFixed(1) + 'Z" style="fill:var(--' + w + ');stroke:none" opacity=".14"/><path d="' + d + '" style="stroke:var(--' + w + ')" stroke-width="2.4"/></svg>';
+  }
+  function pecah(a, nm, kunci) { // hasil per kelompok, dari yang paling merugikan
+    var k = {}; a.forEach(function (j) { var x = kunci(j); if (x == null) return; (k[x] = k[x] || []).push(j); }); var l = Object.keys(k).map(function (x) { return { x: x, r: hitung(k[x]) }; }).sort(function (p, q) { return p.r.tot - q.r.tot; }); if (l.length < 2 && !(l[0] && l[0].x !== 'null')) return ''; if (!l.length) return '';
+    return '<section><h3>' + nm + '</h3><div class="daftarS" style="margin-top:8px">' + l.map(function (z) { return '<div class="st"><span>' + z.x + '<small>' + T('{n} posisi, {p}% untung', { n: z.r.n, p: Math.round(z.r.wr * 100) }) + '</small></span><span class="nl ' + BP.arah(z.r.tot) + '"><b>' + F.uangTanda(z.r.tot) + '</b></span></div>'; }).join('') + '</div></section>';
+  }
+  function gambar() {
+    if (BP.layar !== 'jurnal') return; var a = data(), el = $('jurnalIsi'), r = hitung(a), h = ''; function c(n, v, w) { return '<div><small>' + n + '</small><b' + (w ? ' class="' + w + '"' : '') + '>' + v + '</b></div>'; }
+    if (!a.length) h = '<div class="kosong"><b>' + T('Belum ada catatan') + '</b>' + T('Setiap posisi yang kamu tutup dan catat hasilnya masuk ke sini. Dari situ kelihatan di mana uangnya bocor.') + '</div>';
+    else {
+      h = '<div class="total"><small>' + T('Hasil {n} posisi', { n: r.n }) + '</small><b class="' + BP.arah(r.tot) + '">' + F.uangTanda(r.tot) + ' USDT</b></div><section style="padding-top:4px">' + kurva(a) + '<div class="catat' + (r.tot < 0 && r.n >= 5 ? ' bahaya' : '') + '">' + pesan(r) + '</div></section>';
+      h += '<section><div class="kartu stt"><div class="kisi">' + c(T('Posisi untung'), Math.round(r.wr * 100) + '%') + c(T('Rata untung'), r.m ? F.uangTanda(r.rm) : '-', 'naik') + c(T('Rata rugi'), r.k ? '−' + F.uang(r.rk) : '-', 'turun') + c(T('Untung : rugi'), r.rasio ? r.rasio.toFixed(2) : '-') + c(T('Profit factor'), r.pf ? r.pf.toFixed(2) : '-', r.pf ? r.pf >= 1 ? 'naik' : 'turun' : '') + c(T('Rugi beruntun'), r.runtun + 'x') + '</div></div>' + (r.impas ? '<p class="petunjuk">' + T('Dengan untung : rugi {a}, kamu impas kalau minimal {b}% posisi untung.', { a: r.rasio.toFixed(2), b: Math.ceil(r.impas * 100) }) + '</p>' : '') + '</section>';
+      h += pecah(a, T('Menurut alasan masuk'), function (j) { var x = ALASAN.filter(function (z) { return z[0] === j.al; })[0]; return x ? x[1] : null; }) + pecah(a, T('Menurut arah'), function (j) { return j.s ? j.s > 0 ? 'Long' : 'Short' : null; });
+      h += '<section><h3>' + T('Semua catatan') + '</h3><div class="daftarS" style="margin-top:8px">' + a.slice().reverse().slice(0, 100).map(function (j) { var x = ALASAN.filter(function (z) { return z[0] === j.al; })[0]; return '<button type="button" class="st" data-jurnal="' + j.t + '">' + BP.koin(F.pair(j.pair).base, 'mini') + '<span>' + esc(F.pair(j.pair).base) + (j.s ? ' <i class="lbl ' + (j.s > 0 ? 'l' : 's') + '" style="font-style:normal">' + (j.s > 0 ? 'Long' : 'Short') + '</i>' : '') + '<small>' + F.tgl(j.t) + ' ' + F.jam(j.t) + (x ? ', ' + x[1] : '') + '</small></span><span class="nl ' + BP.arah(j.pnl) + '"><b>' + F.uangTanda(j.pnl) + '</b></span></button>'; }).join('') + '</div><button type="button" class="tbl penuhLebar" data-csv style="margin-top:14px">' + IK('bagi') + '<span>' + T('Bagikan sebagai CSV') + '</span></button></section>';
+    }
+    if (el._h !== h) { el._h = h; el.innerHTML = h; BP.muat(el, '.kisi b,.kisi small'); }
+  }
+  function pilihAlasan(v) { return '<div class="grup"><h2>' + T('Kenapa kamu masuk?') + '</h2><div class="pilihan" data-alasan>' + ALASAN.map(function (x) { return '<button type="button" role="radio" data-al2="' + x[0] + '" aria-checked="' + (x[0] === v) + '">' + x[1] + '</button>'; }).join('') + '</div></div>'; }
+  $('jurnalIsi').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-jurnal]'); if (b) { var t = +b.dataset.jurnal, a = BP.baca('jurnal', []), j = a.filter(function (x) { return x.t === t; })[0]; if (!j) return; var L = BP.lembar('<div class="daftarS">' + [[T('Hasil'), '<span class="nl ' + BP.arah(j.pnl) + '">' + F.uangTanda(j.pnl) + ' USDT</span>'], j.avg ? [T('Avg. price'), '<span class="nl">' + F.harga(j.avg) + '</span>'] : null, j.size ? [T('Size'), '<span class="nl">' + F.jumlah(j.size) + '</span>'] : null, j.kel ? [T('Harga saat dicatat'), '<span class="nl">' + F.harga(j.kel) + '</span>'] : null].filter(Boolean).map(function (x) { return '<div class="st"><span>' + x[0] + '</span>' + x[1] + '</div>'; }).join('') + '</div>' + pilihAlasan(j.al) + '<button type="button" class="tbl bahaya penuhLebar" data-hapusj style="margin-top:16px">' + T('Hapus catatan') + '</button>', { judul: esc(j.pair) });
+      L.onclick = function (x) { var y = x.target.closest('[data-al2]'); if (y) { j.al = y.dataset.al2; BP.simpan('jurnal', a); BP.getar(); L.querySelectorAll('[data-al2]').forEach(function (z) { z.setAttribute('aria-checked', z === y); }); gambar(); } if (x.target.closest('[data-hapusj]')) { BP.simpan('jurnal', a.filter(function (z) { return z !== j; })); BP.tutupLembar(); gambar(); } }; return; }
+    if (e.target.closest('[data-csv]')) { var q = 'time,pair,market,side,size,avg_price,result_usdt,reason\n' + data().map(function (j) { return [new Date(j.t * 1000).toISOString(), j.pair, j.pasar || '', j.s ? j.s > 0 ? 'long' : 'short' : '', j.size || '', j.avg || '', j.pnl, j.al || ''].join(','); }).join('\n'); try { if (root.Android && Android.bagikan) Android.bagikan(q); else BP.salin(q, T('Jurnal disalin')); } catch (x) { } }
+  });
+  BP.pada('masuk', function (n) { if (n === 'jurnal') { $('jurnalIsi')._h = null; gambar(); } });
+  root.BPJurnal = { hitung: hitung, pesan: pesan, pilihAlasan: pilihAlasan, ALASAN: ALASAN, data: data };
+})(typeof self !== 'undefined' ? self : this);

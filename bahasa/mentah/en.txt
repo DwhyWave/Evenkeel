@@ -1,0 +1,835 @@
+Steady in every wave
+Markets
+Settings
+List order
+Market type
+Futures
+Spot
+Category
+Pair
+Price
+Whales
+Filter whales
+Order type
+Signals
+Monitor settings
+Alert type
+Positions
+Add position
+Back
+Find a pair
+Pair name
+Clear
+Exchange
+Analyze
+Find another pair
+Share summary
+Analysis sections
+Candle interval
+Chart layers
+Full screen
+Go to latest candle
+Main menu
+Switch to light theme
+Switch to dark theme
+Close
+{a} copied
+just now
+{n} min
+{n} h
+{n} d
+Gaming and NFT
+Infrastructure
+Privacy
+Exchange tokens
+New
+0% fee
+Stocks and indices
+Gold and commodities
+Top
+Gainers
+Losers
+Watchlist
+Funding
+All
+24h
+{b}, volume in USDT
+Market list not loaded yet
+The exchange is limiting requests. Wait a minute, then try again.
+Check your internet connection, then reload. You can still open a pair with the search button.
+Reload
+No pairs on your watchlist yet
+Open a pair, then tap the bell next to its price. That pair is checked first for entry signals and whales.
+No matching pairs
+Pairs up
+longs pay
+shorts pay
+balanced
+All exchanges
+Which pair is your position in?
+Results in {m}
+Not in the {b} list. Tap Analyze to look for it on other exchanges.
+Recently opened
+Overview
+Plan
+Indicators
+Type a pair name first, for example BTCUSDT.P
+That pair name can't be read. Use letters and numbers, for example BTCUSDT.P
+Looking for {a} on {b}
+Looking for {a} on all exchanges
+Loading candles from {b}
+#{n} by volume
+Try again
+{a} not found
+This pair isn't on {b} ({m}). Check the spelling, or look in the {l} market.
+Search {l}
+The exchange refused this connection
+{b} doesn't serve the region or network you're using.
+Use another exchange
+Too many requests
+Can't reach the exchange
+Check your internet connection. If other sites open normally, your provider may be blocking this exchange.
+Exchange data can't be read
+The exchange sent an unusual answer. Try again or choose another exchange. Code: {k}.
+Recalculated with the latest candle
+1 minute
+5 minutes
+15 minutes
+1 hour
+4 hours
+1 day
+Live from {b}
+Connecting to {b}
+Every second from {b}
+Disconnected from {b}
+Exit full screen
+Entry, stop and reference targets
+My position
+Levels
+Support and resistance
+Since the last swing began
+Separate panel, 14
+Cancel
+Exit
+Not enough price history yet
+This pair only has {n} one-hour candles. A plan needs at least 72, about 3 days after listing. The live chart still works.
+No plan yet
+There isn't enough price history to calculate one.
+Stop watching {a}
+Watch {a}
+Daily
+Open interest
+OI 24h
+Long accounts
+Short accounts
+Max leverage
+24h high
+24h low
+24h volume
+1h range
+7 days
+1h RSI
+Statistics
+Derivatives
+Checking {n} exchanges
+chart
+Combined volume {a} USDT.
+Price gap between exchanges {p}.
+Tap an exchange to move the chart there.
+Not listed on {b}.
+Not connected: {b}.
+{a} of {n}
+Funding 8h
+Volume
+Price now
+Copy {a}
+Exit cancelled
+Initial stop
+{p} from entry
+zone {z}
+close above {x}
+close below {x}
+Reference {n}
+Scenarios
+R is a multiple of the stop distance: 2R means a gain of twice the risk.
+Tap a number to copy it.
+When to exit
+When to enter
+Why this price
+When to cancel the exit
+Why the stop is there
+How to exit
+Cancel the plan if
+Reference prices
+On this pair itself
+Calculating
+Leverage limit
+{n}x at most. Above that, liquidation can come before the stop, which is {p} away.
+Triggered at {j} at {p}.
+Still within the entry limit, up to {x}.
+Price has moved too far to enter.
+How big a position
+Capital
+Risk per signal
+Leverage
+Enter a capital and a risk above 0.
+Size
+{n} contracts
+less than 1 contract ({a})
+Position value
+Margin at {n}x
+Loss if stopped out, fees included
+Estimated liquidation
+Liquidation comes before the stop.
+At {n}x the exchange closes the position at {a}, but the stop is at {b}. Lower it to {m}x or less.
+Liquidation is close to the stop.
+A comfortable limit for this stop is {m}x.
+Not enough capital.
+Buy {a} at most, so the risk is smaller than {p}%.
+Margin is larger than your capital.
+Use at least {n}x or lower the risk.
+A {p}% risk is too high.
+In the {a}–{b} simulation the deepest drawdown was {n}R. At {p}% risk per signal that equals {m} of your capital.
+Save as my position
+No position in {a} yet
+Copy the numbers from your exchange. The app checks the liquidation distance, the SL and the risk.
+Enter position
+Have a position here?
+Enter it to have it checked and guarded
+Enter
+Spot position
+Long position
+Short position
+Edit
+Position is closed
+{p} from price
+LQ, estimated
+What you can do
+What was checked
+A technical calculation from public data, not financial advice. The LQ that counts is the one shown on your exchange.
+Position side
+Margin
+Avg. price
+Liq. price
+optional
+recommended
+Save position
+{a} position
+Position value {a}.
+Leverage about {n}x.
+Liquidation at about {a}.
+Copy the numbers from your exchange app.
+Copy the numbers from the positions page of your exchange app. If LQ is empty, it is estimated from the margin.
+Position saved
+Tap a row to read what it means for this pair.
+{a} of {b}
+Price levels
+More blue lines mean a stronger level: tested more often, or taken from larger candles.
+No recorded level above this price.
+No recorded level below this price.
+Futures positioning
+{b} data, last 1h candle closed at {j}.
+The plan is recalculated each time a 1h candle closes. Price and status are live.
+Technical calculation, not financial advice. Past test results don't guarantee future results.
+Charts by {a}.
+No analysis to share yet
+Summary copied
+No whales in the last {n} min. Below are the largest orders so far.
+Large orders are balanced on both sides.
+More large orders are on the buy side.
+More large orders are on the sell side.
+This is order flow information. It hasn't been proven as an entry signal.
+Large buys, {n} orders
+Large sells, {n} orders
+Buy
+Liquidations: long {a}, short {b}.
+Short liquidated
+Long liquidated
+Sell
+Large orders
+Live, {a} of {n} exchanges
+No exchange is connected
+Connecting to exchanges
+A whale is a single order of {a} USDT or more, based on how busy this pair is across all exchanges. Recording the last {n} min.
+Alert me in the background
+Notify when 1-minute volume jumps 10x in {a}
+Waiting for orders
+Orders in {a} appear here as they happen.
+Liquidations
+Recording paused for {n} min
+{n} new orders
+Waiting for large orders
+Positions force-closed by exchanges appear here as they happen, from {a} USDT.
+Large orders appear here as they happen. The threshold follows how busy each coin is.
+Connecting to {n} exchanges
+data {a}
+Most bought: {a}.
+Most sold: {a}.
+Last 15 minutes, across all watched coins.
+Automatic
+Orders from (USDT)
+Automatic: each coin has its own threshold. BTC is about {a}, small coins can start at {b}.
+Busiest coins to watch
+More coins use more data. 30 coins use about 5 MB per minute, and it stops as soon as you leave this screen.
+Off
+Not connected
+Live
+No matching coins
+Connecting
+Some internet providers block certain exchanges. Those are skipped and the rest keep working.
+Keep at least one exchange
+{a} is no longer watched
+{a} isn't on {b} futures, so it can't be watched yet
+20 pairs at most. Remove one first.
+Watching {a}: entry signals and whales
+{a} was added to your list.
+The monitor works even when the app is closed, and only reads public price data.
+Entry signals
+Checked each time a 1h candle closes, only those that pass the filter. At most {n} per day outside your chosen pairs.
+Stop moves and exits
+Every signal is followed until it ends.
+Whale alert
+Spikes in volume and open interest, checked every 5 minutes.
+Turn on the monitor
+Signals come to you
+The monitor only runs in the Android app
+Monitor turned off
+Monitor is on
+Entry
+Entry {a}, stop moved to {b}
+Entry {a}, stop {b}
+Entry {a}, exit {b}
+Still running
+Closed in profit
+Stopped out
+Signal follow-up
+Near entry
+Your positions
+Monitor is off
+Checked {j}
+{n} chosen pairs
+{n} busiest pairs
+Turn it on to get signals and whales without opening the app
+Background monitor
+Loss brake active until {j}
+Today's losses reached your limit. Entry signals are held back so you don't chase your losses.
+Release
+Notifications not allowed yet
+Signals are still recorded here, but your phone won't alert you
+Allow
+Battery saver is still on
+Android can delay checks by more than ten minutes
+Fix
+Report on {n} signals:
+Simulation mode
+{u} in profit. Equals {a} USDT at {p}% risk on {m} capital
+Every signal's result is recorded automatically. Watch it first before using real money
+Running
+Latest
+No alerts yet
+No entry signals yet
+No whale alerts yet
+No position alerts yet
+Signals are checked each time a 1h candle closes. Those that don't pass the filter aren't sent, so some days may have none.
+Appears when 1-minute volume in your chosen pairs jumps 10x, or when open interest changes sharply in any pair.
+Liquidation, SL, TP and trend reversal warnings for the positions you save.
+Next signal check at {j}.
+This brake is on because the losses you recorded today reached your limit. After a big loss, the next position is often opened in a hurry.
+Release brake
+Keep resting
+Release the loss brake?
+Signals on this phone
+Closed
+Profitable
+Total result
+In money
+No signals have closed yet
+Wait for at least 30 signals before judging. Below that, results are still luck.
+What to expect, from the {a}–{b} simulation
+Winning signals
+Average per signal
+Longest losing streak
+Deepest drawdown
+That drawdown in capital
+At {p}% risk per signal
+Last {n} days
+{n} signals from {k} major coins, {u}% in profit
+{k} futures coins, {n} signals, after a 0.05% fee per side, before funding and slippage. Real results are usually lower.
+On the {k} coins held back until the end, the average was {a} per signal, versus {b} for the old rules.
+The edge is thin and only shows over the long run: you can lose for months first.
+Signal report
+You recorded a loss of {a} USDT today, past your limit of {b} USDT. Entry signals are held until midnight.
+Prices will still be there tomorrow. Resting now costs less than one revenge trade.
+OK, stop for today
+Today's loss limit reached
+The result is recorded for the daily loss brake. Enter the number from your exchange, with a minus sign for a loss.
+Final result
+Just delete
+Record result
+{a} is closed
+Enter a number, for example -2.50.
+Position deleted
+Result of {a} USDT recorded
+Near LQ
+No SL
+Open PnL, {n} positions
+{p} of {a} USDT committed
+Waiting for price
+No positions yet
+Copy size, margin, avg price, TP, SL and LQ from your exchange. The app watches the liquidation distance and alerts you to danger.
+Today's result
+{n} positions closed, {p} of capital. Loss brake at −{r}.
+Phone Settings, Apps, {a}, Battery usage: allow background activity and auto-launch.
+Phone Settings, Apps, {a}: turn on Autostart, then set Battery saver to No restrictions.
+Phone Settings, Battery, Background power consumption: allow {a}. Also turn on Autostart.
+Phone Settings, Battery, Background usage limits: add {a} to Never sleeping apps.
+Look for auto-start or background activity in your phone settings, then allow {a}.
+Appearance
+Language
+Follow phone
+Theme
+Dark
+Light
+Glass effect
+Full
+Reduced
+If scrolling feels heavy, choose Reduced.
+Capital and safety
+Trading capital
+Daily loss brake
+Entry signals are held back when the losses you record reach this limit
+About 3 out of 4 signals end at the stop. Small risk keeps your capital alive until the ones that run far arrive.
+Signals and notifications
+Works even when the app is closed
+Off, no notifications
+After each 1h candle closes, then followed until exit
+Alarm sound for entries
+Rings even when the phone is on silent
+Spikes in volume and open interest
+Position guard
+Near liquidation, SL, TP, trend reversal
+Rings more often, may not become a signal
+Filter
+Signals per day
+Outside your chosen pairs
+Busiest pairs to scan
+Whales from
+Volume within 1 minute
+Quiet hours
+Notifications arrive silently, except position danger
+Send those that don't pass the filter
+Only for chosen pairs. In tests they averaged {r}
+Scanning 30 pairs uses about 15 to 25 MB of data per day.
+Chosen pairs
+Add pair
+Checked first, with no limit on the number of signals.
+Permissions on this phone
+Notifications
+Allowed
+Not yet
+Exempt from battery saver
+Yes
+Autostart
+Send a test notification
+Public data from {n} exchanges. It never asks for an API key and can't open positions. Technical calculation, not financial advice.
+Test: {a}
+This is how an entry signal will arrive. The stop and leverage limit go here. This isn't a real signal.
+Test notification sent
+Allow notifications first
+Used to calculate position size and the loss brake. Only enter money you can afford to lose.
+Save
+Enter a number above 0.
+Add
+Add a chosen pair
+This pair is already on the list.
+View plan
+Enter the size in coins.
+Enter the average entry price.
+Enter the margin in USDT.
+Very far from the current price. Check the decimal point.
+With this margin the leverage would be {n}x. Check the size or margin.
+A long is liquidated below the entry price.
+A short is liquidated above the entry price.
+A long's SL must be below its TP.
+A short's SL must be above its TP.
+All accounts on Binance
+Top trader positions on Binance
+All accounts on Bitget
+{n} coins, {a}–{b}
+nearest high
+24h high
+24h low
+daily high {t}
+daily low {t}
+4h high {t}
+4h low {t}
+1h high {t}
+1h low {t}
+{s}, tested on {n} different days
+EMA {n} on 1h candles ({p})
+EMA {n} on 4h candles ({p})
+Fibonacci {n}% of the last swing ({p})
+Fibonacci {n}% since {t} ({p})
+VWAP of the last swing ({p})
+VWAP since {t} ({p})
+Pullback
+Bounce
+Breakout
+Breakdown
+Reversal
+Price drops to {z}, then a 1h candle closes back above {b}.
+Price rises to {z}, then a 1h candle closes back below {b}.
+A 1h candle closes above {b}. A brief break without a close doesn't count.
+A 1h candle closes below {b}. A brief break without a close doesn't count.
+Skip it if price is already above {x}.
+Skip it if price is already below {x}.
+{n} references meet in this zone: {l}.
+This zone rests on a single reference, so it fails more easily: {a}.
+{z} is {l}. A close above it means sellers at that level are used up.
+{z} is {l}. A close below it means buyers at that level are used up.
+{b} is 1.6 ATR from the latest low. Past it, this decline loses its strength.
+{b} is 1.6 ATR from the latest high. Past it, this rise loses its strength.
+{b} is {l}. Past it, the 1h downtrend pattern is broken.
+{b} is {l}. Past it, the 1h uptrend pattern is broken.
+{s}, {p} from entry or {n} times a normal 1h move.
+It sits below the {t} low ({p}).
+It sits above the {t} high ({p}).
+Any closer and an ordinary swing can easily hit it.
+{p} just below {l}
+{p} just above {l}
+{p} projection, {n}% of the last swing
+{p} projection, no price level here yet
+Don't use a fixed target. Place the initial stop, then trail it {g} (6 ATR) behind the best price since entry. In tests ({ket}) this made {a} per signal, while closing everything at 1R profit made only {b}. The references above are just places where price often stalls.
+Strong quality
+Fair quality
+Weak evidence
+Avoid
+It goes against the trend.
+It moves {p} per hour, too wild.
+Price is already up {p} in 7 days.
+Price is already down {p} in 7 days.
+This pair has been listed for less than 30 days.
+Pairs this new have no evidence in the tests.
+In tests ({ket}), signals in conditions like this averaged {r}.
+Not an entry signal
+Against the trend. In tests ({ket}), setups like this averaged {r}. Use it as an exit sign for positions that follow the old trend.
+Direction isn't clear. In tests ({ket}), setups like this averaged {r}.
+Don't enter yet
+Didn't pass the filter.
+Wait for the hourly move to fall below {p}.
+Wait for price to calm down for a few days.
+In tests ({ket}): {n} signals, {u}% in profit, average {r} per signal after fees.
+Longs without a clear 1h trend (ADX {a}, limit {b}) barely break even.
+With the trend, moving {p} per hour, hasn't run far yet.
+About 3 out of 4 signals end at the stop. The profit comes from the ones that run far.
+This pair's history is too short to calculate its own track record.
+In the last {n} days this setup hasn't triggered and passed the filter on this pair.
+Last {h} days on this pair, those that passed the filter: {n} signals, {u} in profit, average {r} after fees.
+The sample is small, so don't rely on it.
+A 1h candle closes below {x} before the trigger appears.
+A 1h candle closes above {x} before the trigger appears.
+After the breakout, a 1h candle closes back below {x}. That's a false breakout.
+After the breakdown, a 1h candle closes back above {x}. That's a false breakdown.
+Price returns below {x}.
+Price returns above {x}.
+Waiting. Price needs to rise another {p}.
+Waiting. Price needs to fall another {p}.
+Price is in the zone. Wait for a 1h candle to close above {x}.
+Price is in the zone. Wait for a 1h candle to close below {x}.
+Void. Price already passed the stop.
+Price went through the zone. Waiting for a return above {x}.
+Price went through the zone. Waiting for a return below {x}.
+Price is past the line. Wait for the 1h candle to close at {j}.
+not enough data
+strong up
+up
+flat
+down
+strong down
+Trend: {a}.
+Buy setup active since {j}
+Long setup active since {j}
+Short setup active since {j}
+A 1h candle closed above {b}, entry {e}.
+A 1h candle closed below {b}, entry {e}.
+Price is still around the entry.
+Price has moved {r} in favor of the position.
+Price has turned {r} from entry without hitting the stop.
+The entry is too late past {a}, and wrong if price touches {b}.
+Weak evidence: longs like this barely break even in tests.
+Direction isn't clear
+1h candle: {a}, 4h: {b}, daily: {c}. In tests ({ket}), setups without a clear direction made only {r} per signal. Better to wait.
+Too wild to enter
+Already ran far, don't chase it
+Pair is too new
+Not time to buy yet
+Downtrend. What to wait for: a 1h candle closing above {a}. If you already hold the coin, the exit line is at {b}.
+Price is in the short zone
+Price is in the buy zone
+Price is in the long zone
+Zone {z}. No entry until a 1h candle closes above {b}. Next close at {j}.
+Zone {z}. No entry until a 1h candle closes below {b}. Next close at {j}.
+Two ways in: a pullback to {z}, or a 1h candle closing above {b}.
+Two ways in: a bounce to {z}, or a 1h candle closing below {b}.
+Way in: a pullback to {z}.
+Way in: a bounce to {z}.
+Way in: a 1h candle closing above {b}.
+Way in: a 1h candle closing below {b}.
+No entry at {p} yet
+The evidence for a long here is weak because the 1h trend isn't clear yet.
+15 min
+1h RSI {v}.
+Overbought, but that's no reason to short. In tests ({ket}), trend-following signals that passed the filter did better with RSI above 70: average {r}. The danger is a price that has run far, not the RSI.
+Oversold. A bounce can come at any time, but downtrends often stay oversold for days. Wait for price to close above a level, don't guess the bottom.
+Buyers are stronger, not overbought. While it holds above 50, pullbacks tend to be bought.
+Sellers are stronger, not oversold. While it stays below 50, bounces tend to be sold.
+Balanced. RSI gives no direction here.
+On 1h, price is {p} above EMA 20 ({e}), equal to {n} normal moves.
+On 1h, price is {p} below EMA 20 ({e}), equal to {n} normal moves.
+EMA 20 is above EMA 50 ({e}): the order still points up.
+EMA 20 is below EMA 50 ({e}): the order still points down.
+The percentages in the table are the distance from the closing price to the EMA line.
+Not enough 4h data for EMA 50.
+EMA 50 on 4h candles is at {e}. While price stays above it, declines still count as pullbacks.
+EMA 50 on 4h candles is at {e}. While price stays below it, rises still count as bounces.
+This pair doesn't have enough candles for EMA 200.
+EMA 200 on 1h candles is at {e}. A gap this wide rarely lasts, but it doesn't tell you when price will return.
+EMA 200 on 1h candles is at {e}. It's used as the line for the larger trend.
+Up
+Down
+A + means momentum is growing, a − means it's shrinking.
+On 1h, upward momentum is still growing.
+On 1h, upward momentum is starting to fade. That's an early warning, not an exit signal.
+On 1h, downward momentum is still growing.
+On 1h, downward momentum is starting to fade. That's an early warning, not an exit signal.
+ADX measures how strong a trend is, not its direction.
+On 1h {v}: very strong trend.
+On 1h {v}: clear trend.
+On 1h {v}: weak trend, price tends to go back and forth.
+Buyers in control (+DI {a}, −DI {b}).
+Sellers in control (+DI {a}, −DI {b}).
+Above
+Below
+0% means at the lower band, 100% at the upper band. 1h bands: {a} to {b}.
+Price closed outside the upper band: strong push, a pullback to the middle of the band ({m}) would be normal.
+Price closed outside the lower band: strong selling, a bounce to the middle of the band ({m}) would be normal.
+Price is still inside the bands.
+The normal move of one candle. On 1h it's {a} or {p}. A stop closer than this is easily hit. Every stop distance in this app is measured in ATR.
+Compared with the average of the previous 20 candles.
+Last 1h candle {n} times: busy, the move is backed by volume.
+Last 1h candle {n} times: quiet, the move can easily reverse.
+Last 1h candle {n} times: normal.
+The average price of all trades since {t} is {v}.
+Buyers since then are up {p} on average, so many could take profit.
+Buyers since then are down {p} on average, so many want to exit on a bounce.
+Longs pay shorts.
+Shorts pay longs.
+Nobody pays.
+A 100 USDT long pays or receives {u} USDT every {h} hours.
+A 100 USDT short pays or receives {u} USDT every {h} hours.
+That's expensive: {p} per day, eating into positions on the crowded side if held long.
+Still cheap.
+Gap to spot
+Futures trade above spot: futures buyers are pushing, not buyers of the actual coin.
+Futures trade below spot: futures sellers are pressing.
+Open interest {b}
+Value of positions still open on {b}.
+Small: large orders can easily move the price past a stop.
+Binance open interest, 24h
+Rising with price: new positions are driving the rise.
+Rising while price falls: new shorts are entering, or longs are adding to losers.
+Falling while price rises: much of the rise comes from shorts closing, so it fades quickly.
+Falling with price: longs are leaving.
+The crowd leans long. In a downtrend, their stops and liquidations add selling pressure.
+The crowd leans long. A small drop can set off a chain of liquidations.
+The crowd leans short. In an uptrend, liquidated shorts help push price up.
+The crowd leans short. A small rise can set off a short squeeze.
+Balanced, neither side is too crowded.
+After a daily rise of {p} or more
+After a daily drop of {p} or more
+times on this pair, price was lower 3 days later. Median change {m}.
+times on this pair, price was higher 3 days later. Median change {m}.
+The sample is small, so treat it as a picture of the risk, not a forecast.
+Price has passed liquidation
+LQ {a}, price {b}. The exchange has probably closed this position.
+Check your exchange app, then update the numbers here.
+below the 1h low {t}
+above the 1h high {t}
+6 ATR from the best price of the last 24 hours
+2 ATR from the current price
+LQ {a}, {p} from price or {n} times a 1h move.
+Liquidation is far away
+Liquidation is too close
+Liquidation is guarded by the SL
+Liquidation isn't guarded by an SL
+The SL is hit first, as long as the order works.
+Price has passed the SL
+SL {a}, price {b}. If the position is still open, your SL didn't work.
+Check the SL order on your exchange now. If the position is still open, close it or set a new SL at {a}.
+The SL won't get a chance to work
+SL {a} is behind liquidation {b}. The exchange closes the position first and the whole margin is lost.
+No SL yet
+Nothing stops the loss if price keeps falling.
+Nothing stops the loss before liquidation.
+SL is too tight
+SL {a} is only {n} times a 1h move from price, so an ordinary candle can hit it. If hit, the result is {u}.
+SL is set
+SL {a}, {p} from price. If hit, the result is {u}.
+Set an SL at {a}, {d}. If hit, the result is {u}.
+Move liquidation away to {a}: add {m} USDT margin, or cut the size to {s}.
+Move liquidation away to {a}: add {m} USDT margin.
+Enter your capital so the risk can be judged
+If the SL is hit, you lose {a} USDT. Your capital is still the default {m} USDT, change it in Settings.
+The whole margin is at stake: {a} USDT. Your capital is still the default {m} USDT, change it in Settings.
+The risk is large for your capital
+The risk is small for your capital
+If the SL is hit, you lose {a} USDT, {p} of your {m} capital.
+The whole margin is at stake: {a} USDT, {p} of your {m} capital.
+Cut the size to {s}. The loss at the SL becomes {a} USDT, 2% of your capital.
+With the trend
+Trend now: {a}.
+The reason to hold is gone if a 1h candle closes below {x}.
+The reason to hold is gone if a 1h candle closes above {x}.
+Against the trend
+Trend now: {a}. In tests ({ket}), setups against the trend averaged {r}.
+Don't add to the position. Consider exiting if a 1h candle closes below {x}.
+Don't add to the position. Consider exiting if a 1h candle closes above {x}.
+Don't add to the position while it's against the trend.
+Market direction isn't clear
+The trend neither helps nor hurts your position.
+Price moves are wild
+Price moves are normal
+Price moves about {p} per hour. Your SL can fill at a worse price when it jumps.
+Price moves about {p} per hour.
+Don't remove the SL even though it's tight. For more room use {a} ({d}), and cut the size so the loss stays the same.
+Move the SL from {a} to {b}, 6 ATR from the best price of the last 24 hours.
+That locks in {u}.
+The maximum loss shrinks from {a} to {b} USDT.
+Price has passed the TP
+TP {a}, price {b}.
+Check on your exchange whether the TP order was filled.
+There's an obstacle before the TP
+{z} is {l}. TP {a} is behind it.
+A TP at {b} is more likely to fill, just before the obstacle. The result is {u}.
+The risk is larger than the reward
+From entry, the TP is only {n} times the SL distance. A position like this must be right more than {p}% of the time to break even.
+TP is set
+TP {a}, {p} from price. If hit, the result is {u}.
+That's {n} times the SL distance from entry.
+No TP yet
+The next obstacle is {z} ({l}). Closing at {a} gives {u}.
+That's fine as long as the SL trails the price.
+Break-even at {a}
+Includes opening and closing fees. Price has already passed it.
+Includes opening and closing fees. Price hasn't reached it yet.
+You pay funding
+You receive funding
+About {a} USDT per day, {p} of your margin, while funding stays as it is.
+If price turns, the SL at {b} still leaves a profit of {a} USDT.
+If you're wrong, the loss is about {a} USDT because it stops at SL {b}.
+If you're wrong, the loss has no limit because no SL is working.
+If you're wrong, the whole {a} USDT margin can be lost.
+This position is fairly safe
+This position needs watching
+This position isn't safe yet
+{a} of {b} things checked have a problem.
+Everything checked is fine.
+Safe here means the loss is contained, not that it will make a profit.
+Nothing needs changing right now. Let the SL do its job, and the app will tell you if things change.
+From Evenkeel. Technical calculation, not financial advice.
+Price {p}
+Watching {n} favorite pairs and the {r} busiest pairs
+Watching {n} favorite pairs
+Watching the {r} busiest pairs
+Watching your positions
+The first check is running
+Checked {j}. Last 24h: {e} entry signals, {p} whale alerts
+Share analysis
+Monitor status
+Shows that Evenkeel is watching the market
+Entry price, stop and target
+Entry signals, alarm sound
+Same as entry signals, but rings like an alarm even on silent
+Follow-up on entry signals: when to move the stop and when to exit
+Price near entry
+A favorite pair enters a zone or breaks a level
+Large trades and changes in open interest
+Position danger
+Liquidation, SL, TP and trend reversal
+Alerts during quiet hours
+Arrive without sound
+Stop monitoring
+Price has barely moved, so the direction isn't visible yet.
+Price has barely moved.
+Price rose too: the new positions came from buyers.
+Price fell: the new positions came from sellers.
+Price rose: many shorts closed.
+Price fell: many longs left.
+Large positions entering {p}, {u} USDT
+Large positions leaving {p}, {u} USDT
+Open interest {o} in {n} minutes, price {d} to {h}.
+Source: {b}.
+Whale bought {p}, {u} USDT in 1 minute
+Whale sold {p}, {u} USDT in 1 minute
+Large trades in {p}, {u} USDT in 1 minute
+{n}x normal volume.
+{b}% of the trades were buys.
+At {j} price moved {d} to {h}.
+Now {h}.
+This is information, not an entry signal.
+PnL about {u} USDT.
+Price {a}, LQ {b} (estimated).
+Price {a}, LQ {b}.
+Price {a}.
+{p} has passed liquidation
+The exchange has probably closed your long. Check now.
+The exchange has probably closed your short. Check now.
+{p} is {x} from liquidation
+An ordinary 1h candle moves {x}.
+{p} touched the SL at {h}
+Make sure the SL order of your long was filled.
+Make sure the SL order of your short was filled.
+{p} touched the TP at {h}
+Make sure the TP order of your long was filled.
+Make sure the TP order of your short was filled.
+{p} entered the long zone {z}
+{p} entered the short zone {z}
+Price {a}. No entry yet: wait for the 1h candle to close at {j} above {b}.
+Price {a}. No entry yet: wait for the 1h candle to close at {j} below {b}.
+{p} broke {h}
+Price {a}. Only valid if the 1h candle closes at {j} above {b}. If it does, an entry notification follows.
+Price {a}. Only valid if the 1h candle closes at {j} below {b}. If it does, an entry notification follows.
+Long {p}, entry {h}
+Short {p}, entry {h}
+The {j} 1h candle bounced from zone {z}, trend {t}.
+The {j} 1h candle was rejected at zone {z}, trend {t}.
+The {j} 1h candle closed above {z}, trend {t}.
+The {j} 1h candle closed below {z}, trend {t}.
+Stop {a} ({p}).
+No fixed target: the stop trails the price, and the app tells you when to move it and when to exit.
+Skip it if price is already above {h}. Leverage {n}x at most.
+Skip it if price is already below {h}. Leverage {n}x at most.
+Didn't pass the filter: {s}.
+Weak quality: longs without a clear trend haven't been profitable in tests.
+Fair quality.
+Strong quality.
+{p} trend is against your long
+{p} trend is against your short
+Trend now {t}, 1h candle closed at {h}. Open the app to see your exit line.
+this pair has been listed for less than 30 days
+it moves {p} per hour, too wild
+price has already moved {p} in 7 days
+the direction isn't clear
+Move the {p} stop to {h}
+Profit locked in: {r}.
+The long's stop has passed the entry price {e}, so this signal can no longer lose.
+The short's stop has passed the entry price {e}, so this signal can no longer lose.
+Price {a}, running result {r}. Move the SL order on your exchange to {h}.
+Close long {p}, 30 days have passed, result {r}
+Close short {p}, 30 days have passed, result {r}
+Exit long {p} at {h}, result {r}
+Exit short {p} at {h}, result {r}
+Long {p} stopped at {h}, result {r}
+Short {p} stopped at {h}, result {r}
+Entry {e}. The trailing stop was hit, so the rest of the position is best closed.
+Entry {e}. This loss was planned from the start: about 3 out of 4 signals do end at the stop. Don't answer it with a bigger position.
